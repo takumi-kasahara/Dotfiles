@@ -30,7 +30,7 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Imports all *.reg files under Windows\Settings recursively and runs all *.cmd scripts under Windows\Scripts.
+Imports all `*.reg` files under Windows\Settings recursively and runs all `*.cmd` scripts under Windows\Scripts.
 Also copies user international settings to the welcome screen and new user profile, then restarts Explorer.
 
 ## EXAMPLES

@@ -117,8 +117,8 @@ Use a label-based helper for a subroutine that returns with `exit /B`.
 ```bat
 :: label-based helper
 :subroutine
-	rem add logic here.
-	exit /B
+  rem add logic here.
+  exit /B
 :: end subroutine
 ```
 

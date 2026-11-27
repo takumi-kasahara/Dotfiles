@@ -12,23 +12,23 @@ When creating pull request descriptions or reviewing PRs:
 
 ## PR Description Template
 
-**What changed**
+### What changed
 
 - Clear summary of modifications and affected components
 - Link to related issues or tickets
 
-**Why**
+### Why
 
 - Business context and requirements
 - Technical reasoning for approach taken
 
-**Testing**
+### Testing
 
 - [ ] Unit tests pass and cover new functionality
 - [ ] Manual testing completed for user-facing changes
 - [ ] Performance/security considerations addressed
 
-**Breaking Changes**
+### Breaking Changes
 
 - List any API changes or behavioral modifications
 - Include migration instructions if needed
