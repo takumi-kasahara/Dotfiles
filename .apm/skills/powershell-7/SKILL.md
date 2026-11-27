@@ -96,6 +96,10 @@ Do not use `+` for string concatenation.
 - NG: `Join-Path $PSScriptRoot 'src\module.psm1'`
 - NG: `Join-Path -Path $PSScriptRoot -ChildPath 'src\module.psm1'`
 
+#### References
+
+- [Join-Path](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/join-path?view=powershell-7.6)
+
 ### Wildcard Handling
 
 - `Split-Path` accepts wildcard patterns through `-Path`, and passing an uncertain input via the pipeline can cause unexpected behavior.
@@ -110,10 +114,6 @@ Do not use `+` for string concatenation.
 
 - [Split-Path](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/split-path?view=powershell-7.6)
 - [WildcardPattern.Escape(String) Method](https://learn.microsoft.com/en-us/dotnet/api/system.management.automation.wildcardpattern.escape?view=powershellsdk-7.4.0)
-
-#### References
-
-- [Join-Path](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/join-path?view=powershell-7.6)
 
 ### File Content Output
 
@@ -159,7 +159,7 @@ Follow the [comment-based help guidelines](./references/comment-based-help.md) w
 
 Follow the [Pester v6 test guidelines](./references/powershell-pester.md) when creating or updating tests.
 
-## C#
+## C\#
 
 Follow the [C# guidelines](./references/csharp.md) when creating or updating C# code.
 
