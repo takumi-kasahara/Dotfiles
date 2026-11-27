@@ -26,7 +26,7 @@
         "-ExecutionPolicy",
         "RemoteSigned",
         "-File",
-        "Docs.ps1"
+        "Build.Docs.ps1"
       ],
       "problemMatcher": [],
       "hide": true
