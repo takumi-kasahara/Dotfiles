@@ -1,4 +1,4 @@
-lockfile_version: "4"
+lockfile_version: '4'
 apm_version: 0.39.1
 manifest_targets:
   - copilot
@@ -1917,7 +1917,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:c0ce4716ac5a6162118269830a9f1d42541c4b2fa55057d2296de8811d955e95
+    content_hash: sha256:91a419de880cb242504adea6899a27368ae80b1acfb5db0c3545184e3e5a193e
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-5/references/powershell-pester.md
@@ -1944,7 +1944,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:011695c75435e00f91b88753a34dc93608a43687b55e0bfd702aa876ab29c8ff
+    content_hash: sha256:2d01dc229bf0fe97a3319b43f313fd71acbcc24a87626dccc1c28f4708e440ce
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-5/scripts/analyze.ps1.md
@@ -1971,7 +1971,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:82e13e2dbdce6e66babfef1c660567257eae8e57150a46bf46dfd44717c60d27
+    content_hash: sha256:b4bb5857a893cf9ed1b7c5be0be1e5f97089dd2bfbf45a441d8c07460e33f636
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-5/scripts/parse.ps1.md
@@ -1980,7 +1980,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:2eaa1c7cd9886e0774cd047a5d9e3fcf6d4554333d3222180e55762f698ab334
+    content_hash: sha256:10ae16ae6eb6d52df8e6595024a529f88aa264e278afbf690dd9c1470fbaafc9
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-5/scripts/pester.cmd
@@ -1998,7 +1998,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:06a42649bb814dc8e2be928a687fa7beba5ca850228d67bc8fec66ee13d6a8d9
+    content_hash: sha256:f2015c2307c5ef03b37eaaeb67de7d77e1431130043e880265d7f064ba9623ea
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-5/scripts/pester.ps1.md
@@ -2007,7 +2007,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:d6b1bdebe3b46b7995c7913af4ebe8bf3119e0708563bc30de7ee51c251bdf16
+    content_hash: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-7
@@ -2061,7 +2061,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:decfddcf62571b53212406b76c79b632c70963a88fd3215b9a7c971ff825b45e
+    content_hash: sha256:a9a24252ce488acbf3a43beff9728e948a2794dcf6eacab9cbbfb6760212e449
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-7/references/powershell-pester.md
@@ -2142,7 +2142,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:3aad17bd8841108e1723f65b5bf0fdbb292211b7d03b7ad6c60d5aa311953609
+    content_hash: sha256:a40a793852d0d7b42e8552c855ec35e8d698367c326e316317e5985a748bb287
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-7/scripts/pester.ps1.md
@@ -2151,7 +2151,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:9ca9c50f1cd1288890ecc8209651e90cfbb2b195b740087c966b9447403f6a86
+    content_hash: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
   - kind: project-relative
     target: copilot
     value: .agents/skills/pptx
@@ -3720,22 +3720,22 @@ local_deployed_file_hashes:
   .agents/skills/powershell-5/references/cmd.md: sha256:9f0083c72307dbf31bd8159100e7c2888d2a6095701c7ff0fb9f90b1f1c7cc83
   .agents/skills/powershell-5/references/comment-based-help.md: sha256:a61d1ffcd1a56d3917d3ac2b8244b3be73a3d4ee9e1df39ad7709b4f56af9b7a
   .agents/skills/powershell-5/references/csharp.md: sha256:645f4995bf67b0258f45d1fca7e344627fa4e70163bc2e0108b8c65eff2e24aa
-  .agents/skills/powershell-5/references/powershell-cmdlet.md: sha256:c0ce4716ac5a6162118269830a9f1d42541c4b2fa55057d2296de8811d955e95
+  .agents/skills/powershell-5/references/powershell-cmdlet.md: sha256:91a419de880cb242504adea6899a27368ae80b1acfb5db0c3545184e3e5a193e
   .agents/skills/powershell-5/references/powershell-pester.md: sha256:8ccfbecc2c94b21b19ccd96bf6403d6eb60e194b19a70bd7726b95ef2ee315de
   .agents/skills/powershell-5/scripts/analyze.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
-  .agents/skills/powershell-5/scripts/analyze.ps1: sha256:011695c75435e00f91b88753a34dc93608a43687b55e0bfd702aa876ab29c8ff
+  .agents/skills/powershell-5/scripts/analyze.ps1: sha256:2d01dc229bf0fe97a3319b43f313fd71acbcc24a87626dccc1c28f4708e440ce
   .agents/skills/powershell-5/scripts/analyze.ps1.md: sha256:b7f6c4b962967de892bf485ea9b791f51adc8d340ab5641e34a7bc66ce714b8d
   .agents/skills/powershell-5/scripts/parse.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
-  .agents/skills/powershell-5/scripts/parse.ps1: sha256:82e13e2dbdce6e66babfef1c660567257eae8e57150a46bf46dfd44717c60d27
-  .agents/skills/powershell-5/scripts/parse.ps1.md: sha256:2eaa1c7cd9886e0774cd047a5d9e3fcf6d4554333d3222180e55762f698ab334
+  .agents/skills/powershell-5/scripts/parse.ps1: sha256:b4bb5857a893cf9ed1b7c5be0be1e5f97089dd2bfbf45a441d8c07460e33f636
+  .agents/skills/powershell-5/scripts/parse.ps1.md: sha256:10ae16ae6eb6d52df8e6595024a529f88aa264e278afbf690dd9c1470fbaafc9
   .agents/skills/powershell-5/scripts/pester.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
-  .agents/skills/powershell-5/scripts/pester.ps1: sha256:06a42649bb814dc8e2be928a687fa7beba5ca850228d67bc8fec66ee13d6a8d9
-  .agents/skills/powershell-5/scripts/pester.ps1.md: sha256:d6b1bdebe3b46b7995c7913af4ebe8bf3119e0708563bc30de7ee51c251bdf16
+  .agents/skills/powershell-5/scripts/pester.ps1: sha256:f2015c2307c5ef03b37eaaeb67de7d77e1431130043e880265d7f064ba9623ea
+  .agents/skills/powershell-5/scripts/pester.ps1.md: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
   .agents/skills/powershell-7/SKILL.md: sha256:ca0b9397938525681fcb34ad5dc6d50220fd0718b68c2ae3767c48a57a95622d
   .agents/skills/powershell-7/references/cmd.md: sha256:739daef87823b801362d8489939a5a62a21e25f9e13513a5534d59dc23b2e196
   .agents/skills/powershell-7/references/comment-based-help.md: sha256:32750b5e72423b4473e1b92df9969da594cc18a53a865d26025f2b419e3fe56b
   .agents/skills/powershell-7/references/csharp.md: sha256:98e745b6501c8855e58a8389de57e1f9d5b39c284947ad454d1a941531e3767b
-  .agents/skills/powershell-7/references/powershell-cmdlet.md: sha256:decfddcf62571b53212406b76c79b632c70963a88fd3215b9a7c971ff825b45e
+  .agents/skills/powershell-7/references/powershell-cmdlet.md: sha256:a9a24252ce488acbf3a43beff9728e948a2794dcf6eacab9cbbfb6760212e449
   .agents/skills/powershell-7/references/powershell-pester.md: sha256:8ccfbecc2c94b21b19ccd96bf6403d6eb60e194b19a70bd7726b95ef2ee315de
   .agents/skills/powershell-7/scripts/analyze.cmd: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
   .agents/skills/powershell-7/scripts/analyze.ps1: sha256:8c05d776ea492c4785d0de512e0b925b74c49fad9655a5f01a89e6863969a45c
@@ -3744,8 +3744,8 @@ local_deployed_file_hashes:
   .agents/skills/powershell-7/scripts/parse.ps1: sha256:0a86598ab8027276fabd83e1b1f519c52b8ddf9365b1cf9ee9e3ad0c41a2eeef
   .agents/skills/powershell-7/scripts/parse.ps1.md: sha256:6b53462b2d40708c02fc68888f9a6885a38e806a353f7f82ef3182fad65c59d2
   .agents/skills/powershell-7/scripts/pester.cmd: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
-  .agents/skills/powershell-7/scripts/pester.ps1: sha256:3aad17bd8841108e1723f65b5bf0fdbb292211b7d03b7ad6c60d5aa311953609
-  .agents/skills/powershell-7/scripts/pester.ps1.md: sha256:9ca9c50f1cd1288890ecc8209651e90cfbb2b195b740087c966b9447403f6a86
+  .agents/skills/powershell-7/scripts/pester.ps1: sha256:a40a793852d0d7b42e8552c855ec35e8d698367c326e316317e5985a748bb287
+  .agents/skills/powershell-7/scripts/pester.ps1.md: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
   .agents/skills/pull-request-assistant/SKILL.md: sha256:2e0c9901d32ee1420deb31992f90deded510e0ac60babadd547e2a7243f4e41a
   .agents/skills/rubberduck-vba/SKILL.md: sha256:a631f26585cb261925205f17ef570c59611486607979ca4de8ba34ae5cb83dd5
   .agents/skills/rubberduck-vba/assets/TestModule.bas: sha256:fe1ce4894d5cb7e46f07cda2e2ddb3d8ffc4a7819806fc460491539a5ee8d087
