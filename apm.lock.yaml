@@ -1,4 +1,4 @@
-lockfile_version: '4'
+lockfile_version: "4"
 apm_version: 0.39.1
 manifest_targets:
   - copilot
@@ -250,44 +250,6 @@ dependencies:
       - path: skills/secret-scanning/LICENSE
         source: LICENSE
         hash: sha256:2510b446bc1f0cf9702453075d20cd88631e20e5642658edb7325d9c1eb534f7
-  - repo_url: microsoftdocs/mcp
-    name: microsoft-docs
-    host: github.com
-    resolved_commit: f0a9478a954c9b3a7c6525a5183466902ca60731
-    version: 0.3.1
-    package_type: marketplace_plugin
-    content_hash: sha256:113343bf04e6514b47a23124bc004b122c3107d0c9053ee9dca812883892be74
-    carried_licenses:
-      - path: .apm/skills/microsoft-code-reference/LICENSE
-        source: LICENSE
-        hash: sha256:7183ef9749eb9b75e710a81a4c812a9405cc184f087500581a973e5929ac3f5e
-      - path: .apm/skills/microsoft-docs/LICENSE
-        source: LICENSE
-        hash: sha256:7183ef9749eb9b75e710a81a4c812a9405cc184f087500581a973e5929ac3f5e
-      - path: .apm/skills/microsoft-skill-creator/LICENSE
-        source: LICENSE
-        hash: sha256:7183ef9749eb9b75e710a81a4c812a9405cc184f087500581a973e5929ac3f5e
-      - path: cli/assets/microsoft-learn-cli/LICENSE
-        source: LICENSE
-        hash: sha256:7183ef9749eb9b75e710a81a4c812a9405cc184f087500581a973e5929ac3f5e
-      - path: skills/microsoft-code-reference/LICENSE
-        source: LICENSE
-        hash: sha256:7183ef9749eb9b75e710a81a4c812a9405cc184f087500581a973e5929ac3f5e
-      - path: skills/microsoft-docs/LICENSE
-        source: LICENSE
-        hash: sha256:7183ef9749eb9b75e710a81a4c812a9405cc184f087500581a973e5929ac3f5e
-      - path: skills/microsoft-skill-creator/LICENSE
-        source: LICENSE
-        hash: sha256:7183ef9749eb9b75e710a81a4c812a9405cc184f087500581a973e5929ac3f5e
-    native_plugin:
-      name: microsoft-docs
-      root: .agents/plugins/microsoft-docs
-      fingerprint: sha256:86a8cebf142f1125b843180c4e6e8681661696432e3cf7986a509c660f195bf6
-      marketplace:
-        name: apm-p-50a26669
-        path: ./.agents/plugins
-    native_declared:
-      - copilot
 deployments:
   - kind: project-relative
     target: copilot
@@ -1668,15 +1630,6 @@ deployments:
     content_hash: sha256:0bac3fbf3d347402b844c037a268f26faec2738fbc41d49cd7d50c251e96b6d5
   - kind: uri
     target: mcp
-    value: microsoft-learn
-    runtime: copilot
-    scope: project
-    owners:
-      - .
-    active_owner: .
-    content_hash: sha256:3476022fecd0a5da71b13372c38ff1ad685f6ff876a168103d40f7561209b041
-  - kind: uri
-    target: mcp
     value: textlint
     runtime: copilot
     scope: project
@@ -1686,7 +1639,6 @@ deployments:
     content_hash: sha256:2175d4d89e3e8b58fc215cc9d537418084739dff1f019b53e97c150b95056cf5
 mcp_servers:
   - github-ghas-tools
-  - microsoft-learn
   - textlint
 mcp_configs:
   github-ghas-tools:
@@ -1697,11 +1649,6 @@ mcp_configs:
       X-MCP-Toolsets: code_security,secret_protection,security_advisories,dependabot
       X-MCP-Tools: run_secret_scanning
     url: https://api.githubcopilot.com/mcp/
-  microsoft-learn:
-    name: microsoft-learn
-    transport: http
-    registry: false
-    url: https://learn.microsoft.com/api/mcp
   textlint:
     name: textlint
     transport: stdio
@@ -1714,11 +1661,9 @@ mcp_configs:
 mcp_target_servers:
   copilot:
     - github-ghas-tools
-    - microsoft-learn
     - textlint
 mcp_config_provenance:
   github-ghas-tools: github/advanced-security
-  microsoft-learn: microsoft-docs
 local_deployed_files:
   - .agents/skills/autohotkey
   - .agents/skills/autohotkey/SKILL.md
