@@ -32,7 +32,6 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 The script validates the provided path, locates the corresponding module and test files, configures Pester settings, and invokes Pester.
-If not running in PowerShell Desktop edition, the script exits without running tests.
 
 ## EXAMPLES
 

@@ -1,31 +1,12 @@
 # Cmdlet Guidelines
 
-Use this checklist by section:
-
-### Cmdlet Pattern
-
-1. Pick the correct cmdlet pattern (`New-*`, `Get-*`, `Set-*`, `Remove-*`, `Export-*`, `Import-*`).
-
-### Parameters and Behavior
-
-1. Apply parameter and attribute rules from the parameter section.
-2. If `SupportsShouldProcess` is enabled, verify `-WhatIf` and `-Confirm` behavior.
-
-### Error Handling
-
-1. Add clear, user-friendly terminating errors for invalid or unsupported parameter values, including valid alternatives.
-
-- If using `[CmdletBinding(SupportsShouldProcess)]`, always implement `-WhatIf`/`-Confirm` behavior.
-- Refer to existing similar functions and tests.
-- If a parameter value is invalid or unsupported, throw a clear terminating error that states the issue and valid alternatives.
-
-### Parameter Guidelines
+## Parameter Guidelines
 
 - When adding `[CmdletBinding(SupportsShouldProcess)]`, follow official documentation:
   - Always call `$PSCmdlet.ShouldProcess()`.
   - Add `-WhatIf:$WhatIfPreference` to any command that supports `-WhatIf`.
 
-#### `New-*`
+### `New-*`
 
 - `[CmdletBinding(SupportsShouldProcess)]`
   - `[switch]$Force`
@@ -36,7 +17,7 @@ Use this checklist by section:
   - `[Parameter(Mandatory, Position = 0, ValueFromPipeline, ValueFromPipelineByPropertyName)]`
   - `[ValidateScript({ Test-Path -LiteralPath $_ -IsValid })]`
 
-#### `Get-*`
+### `Get-*`
 
 - `[string[]]$Path`
   - `[Parameter(Mandatory, Position = 0)]`
@@ -47,7 +28,7 @@ Use this checklist by section:
   - `[Parameter(Mandatory, ParameterSetName = 'LiteralPathSet', ValueFromPipelineByPropertyName)]`
   - `[ValidateScript({ Test-Path -LiteralPath $_ })]`
 
-#### `Set-*` / `Remove-*`
+### `Set-*` / `Remove-*`
 
 - `[CmdletBinding(SupportsShouldProcess)]`
   - `[switch]$Force`: ignore read-only attributes and overwrite.
@@ -60,7 +41,7 @@ Use this checklist by section:
   - `[Parameter(Mandatory, ParameterSetName = 'LiteralPathSet', ValueFromPipelineByPropertyName)]`
   - `[ValidateScript({ Test-Path -LiteralPath $_ })]`
 
-#### `Export-*`
+### `Export-*`
 
 - `[CmdletBinding(SupportsShouldProcess)]`
   - `[switch]$Force`: ignore read-only attributes and overwrite.
@@ -71,7 +52,7 @@ Use this checklist by section:
   - `[Parameter(Mandatory, Position = 0, ValueFromPipeline, ValueFromPipelineByPropertyName)]`
   - `[ValidateScript({ Test-Path -LiteralPath $_ -IsValid })]`
 
-#### `Import-*`
+### `Import-*`
 
 - `[CmdletBinding(SupportsShouldProcess)]`
   - `[switch]$Force`: ignore read-only attributes and overwrite.
@@ -80,7 +61,15 @@ Use this checklist by section:
   - `[Parameter(Mandatory, Position = 0, ValueFromPipeline, ValueFromPipelineByPropertyName)]`
   - `[ValidateScript({ Test-Path -LiteralPath $_ })]`
 
-### Resources
+## Error Handling
+
+Add clear, user-friendly terminating errors for invalid or unsupported parameter values, including valid alternatives.
+
+- If using `[CmdletBinding(SupportsShouldProcess)]`, always implement `-WhatIf`/`-Confirm` behavior.
+- Refer to existing similar functions and tests.
+- If a parameter value is invalid or unsupported, throw a clear terminating error that states the issue and valid alternatives.
+
+## Resources
 
 - [about_Functions_Advanced_Methods](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_advanced_methods?view=powershell-7.6)
 - [about_Functions_Advanced_Parameters](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_advanced_parameters?view=powershell-7.6)
@@ -91,7 +80,7 @@ Use this checklist by section:
 - [Everything you wanted to know about ShouldProcess](https://learn.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-shouldprocess?view=powershell-7.6)
 - [Cmdlet.ShouldProcess Method](https://learn.microsoft.com/en-us/dotnet/api/system.management.automation.cmdlet.shouldprocess?view=powershellsdk-7.4.0)
 
-#### Utility Modules
+## Utility Modules
 
 - [parse.ps1](../scripts/parse.ps1) parses PowerShell files.
 - [analyze.ps1](../scripts/analyze.ps1) runs PSScriptAnalyzer.

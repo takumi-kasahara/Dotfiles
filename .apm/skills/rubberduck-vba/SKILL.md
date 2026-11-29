@@ -30,16 +30,16 @@ Use this skill to implement or maintain VBA components with accurate Rubberduck 
 
 ### Common annotations
 
-| Annotation                    | Target and purpose                                           | Scope / rule                                                     |
-| ----------------------------- | ------------------------------------------------------------ | ---------------------------------------------------------------- |
-| `@ModuleDescription("...")`   | Module description (`VB_Description`)                        | Standard, class, and document modules                            |
-| `@PredeclaredId`              | Predeclared class instance (`VB_PredeclaredId = True`)       | Class modules only                                               |
-| `@Exposed`                    | Exposed class (`VB_Exposed = True`)                          | Class modules only                                               |
-| `@VariableDescription("...")` | Description for a module field (`VB_VarDescription`)         | Immediately above the field                                      |
-| `@Description("...")`         | Procedure/property description (`MemberName.VB_Description`) | Immediately above the member                                     |
-| `@ExcelHotkey("D")`           | Excel macro shortcut (`VB_ProcData.VB_Invoke_Func`)          | Lowercase maps to Ctrl+key.<br>Uppercase maps to Ctrl+Shift+key. |
-| `@DefaultMember`              | Default class member (`VB_UserMemId = 0`)                    | Class modules; only one member                                   |
-| `@Enumerator`                 | Enumerator member (`VB_UserMemId = -4`)                      | Class modules; typically `NewEnum` returning `IUnknown`          |
+| Annotation                    | Target and purpose                                           | Scope / rule                                                  |
+| ----------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------- |
+| `@ModuleDescription("...")`   | Module description (`VB_Description`)                        | Standard, class, and document modules                         |
+| `@PredeclaredId`              | Predeclared class instance (`VB_PredeclaredId = True`)       | Class modules only                                            |
+| `@Exposed`                    | Exposed class (`VB_Exposed = True`)                          | Class modules only                                            |
+| `@VariableDescription("...")` | Description for a module field (`VB_VarDescription`)         | Immediately above the field                                   |
+| `@Description("...")`         | Procedure/property description (`MemberName.VB_Description`) | Immediately above the member                                  |
+| `@ExcelHotkey("D")`           | Excel macro shortcut (`VB_ProcData.VB_Invoke_Func`)          | Lowercase maps to Ctrl+key; uppercase maps to Ctrl+Shift+key. |
+| `@DefaultMember`              | Default class member (`VB_UserMemId = 0`)                    | Class modules; only one member                                |
+| `@Enumerator`                 | Enumerator member (`VB_UserMemId = -4`)                      | Class modules; typically `NewEnum` returning `IUnknown`       |
 
 Example:
 

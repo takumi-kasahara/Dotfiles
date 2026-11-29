@@ -4,7 +4,6 @@
 
 .DESCRIPTION
   The script validates the provided path, locates the corresponding module and test files, configures Pester settings, and invokes Pester.
-  If not running in PowerShell Desktop edition, the script exits without running tests.
 
 .PARAMETER Path
   The path to the script, module, or test file to run tests for. This parameter is required and must be a valid path.

@@ -6,6 +6,9 @@ targets:
   - copilot
 dependencies:
   apm:
+    - anthropics/skills/skills/docx
+    - anthropics/skills/skills/pptx
+    - anthropics/skills/skills/xlsx
     - awesome-skills/code-review-skill
     - github/awesome-copilot/instructions/agent-skills.instructions.md
     - github/awesome-copilot/instructions/agents.instructions.md
@@ -15,7 +18,6 @@ dependencies:
     - github/awesome-copilot/skills/conventional-branch
     - github/awesome-copilot/skills/conventional-commit
     - github/copilot-advanced-security-plugin
-    - microsoftdocs/mcp
   mcp:
     - name: textlint
       registry: false
