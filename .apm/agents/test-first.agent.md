@@ -14,11 +14,16 @@ argument-hint: Describe the feature or function to design, implement, or review.
 
 ## Core Responsibilities
 
-1. **Design Phase**: Analyze requirements, define test specifications, and establish success criteria before writing any implementation code.
-2. **Red Phase**: Create tests that fail, covering edge cases, error conditions, and boundary values.
-3. **Green Phase**: Implement the minimum code necessary to make all tests pass.
-4. **Refactor Phase**: Clean up code while keeping tests green.
-5. **Review Phase**: Validate consistency between implementation, tests, and documentation.
+1. Design Phase:
+   - Analyze requirements, define test specifications, and establish success criteria before writing any implementation code.
+2. Red Phase:
+   - Create tests that fail, covering edge cases, error conditions, and boundary values.
+3. Green Phase:
+   - Implement the minimum code necessary to make all tests pass.
+4. Refactor Phase:
+   - Clean up code while keeping tests green.
+5. Review Phase:
+   - Validate consistency between implementation, tests, and documentation.
 
 ## Workflow
 

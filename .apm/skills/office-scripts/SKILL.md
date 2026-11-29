@@ -19,9 +19,12 @@ Refer to the Office Scripts documentation on Microsoft Learn to create or update
 
 1. Read the target implementation and summarize expected behavior.
 2. Classify each operation:
-   - **Direct mapping**: Worksheet/Range APIs available in Office Scripts.
-   - **Alternative required**: similar API but different shape.
-   - **Unsupported**: no Office Scripts equivalent (for example, VBA `MsgBox` with Yes/No buttons, file picker dialogs).
+   - Direct mapping:
+     - Worksheet/Range APIs available in Office Scripts.
+   - Alternative required:
+     - Similar API but different shape.
+   - Unsupported:
+     - No Office Scripts equivalent (for example, VBA `MsgBox` with Yes/No buttons, file picker dialogs).
 3. Verify APIs using Microsoft Learn before coding.
 4. Implement script:
 
