@@ -27,8 +27,10 @@ Guidelines for writing and editing AutoHotkey v2 scripts in this repository.
 
 ### Equality Operators
 
-- **Prohibited**: `=` and `!=` operators for equality/inequality checks.
-- **Required**: Use `==` for equality and `!==` for inequality.
+- Prohibited:
+  - `=` and `!=` operators for equality/inequality checks.
+- Required:
+  - Use `==` for equality and `!==` for inequality.
   - [Equality Operators](https://www.autohotkey.com/docs/v2/Variables.htm#equal)
 - `=` performs case-insensitive string comparison, which can lead to unexpected behavior.
 - `==` performs strict equality comparison (type and value).
