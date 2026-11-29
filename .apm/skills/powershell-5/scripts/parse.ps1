@@ -19,14 +19,10 @@
 
 .PARAMETER OutputPath
   Path to the JSON file to write the parse errors. Defaults to errors.json in the current directory.
-  .\Parse.ps1 -Path .\Script.ps1
-
-  Parses the specified PowerShell file and reports any syntax errors.
 
 .LINK
   https://learn.microsoft.com/en-us/dotnet/api/system.management.automation.language.parser.parsefile?view=powershellsdk-1.1.0
 #>
-using namespace System.Globalization
 using namespace System.Management.Automation.Language
 
 [CmdletBinding()]
