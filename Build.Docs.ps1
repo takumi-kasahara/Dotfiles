@@ -21,9 +21,8 @@ $docs = '.\Docs'
 Get-ChildItem -Filter '*.ps1' |
 ForEach-Object { Get-Command -Name $_ } |
 ForEach-Object { New-MarkdownCommandHelp -CommandInfo $_ -OutputFolder $docs -Force }
-
-npx.cmd prettier --write "$docs\**\*.md"
-npx.cmd markdownlint-cli2 --fix "$docs\**\*.md"
+npx.cmd prettier --write "$docs/**/*.md"
+npx.cmd markdownlint-cli2 --fix "$docs/**/*.md"
 
 @(
   '.\.apm\skills\autohotkey\scripts'
@@ -36,6 +35,6 @@ ForEach-Object {
   Get-ChildItem -Path ([WildcardPattern]::Escape($_) | Join-Path -ChildPath '*.ps1') -File |
   ForEach-Object { Get-Command -Name $_ } |
   ForEach-Object { New-MarkdownCommandHelp -CommandInfo $_ -OutputFolder $root -Force }
-  npx.cmd prettier --write "$root\*.md"
-  npx.cmd markdownlint-cli2 --fix "$root\*.md"
+  npx.cmd prettier --write "$root/*.md"
+  npx.cmd markdownlint-cli2 --fix "$root/*.md"
 }
