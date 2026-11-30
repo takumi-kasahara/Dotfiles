@@ -648,17 +648,6 @@
   "notebook.stickyScroll.enabled": true,
   "notebook.variablesView": true,
   // #endregion
-  // #region onboarding
-  "onboarding.developerMode": {
-    "chat.agentHost.worktreeSendChoice": true,
-    "chat.onboarding.agentPickerInAttachContext": true,
-    "chat.onboarding.chatInput": true,
-    "markdownEditor.nudge.preview": true,
-    "markdownEditor.nudge.textEditor": true,
-    "workbench.folderLocation.introduction": true
-  },
-  "onboarding.spotlight.backdrop": true,
-  // #endregion
   // #region problems
   "problems.showCurrentInStatus": true,
   // #endregion
