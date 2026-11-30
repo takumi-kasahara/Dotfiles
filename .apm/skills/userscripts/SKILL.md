@@ -70,10 +70,14 @@ for (let i = 0; i < items.length; i++) {
 
 ## Gotchas
 
-- **Do not annotate return types unless necessary** — the project relies on inference; only add explicit types for clarity or to satisfy `@ts-expect-error` DOM-lib gaps.
-- **`strict: true` is enabled** — all code must pass strict type checking; avoid `any` and ensure null-safety.
-- **`allowImportingTsExtensions: true`** — imports may include the `.ts` extension; keep them consistent within a file.
-- **Build scripts are also TypeScript** — `.tools/*.ts` follow the same conventions, not loose Node scripting.
+- Do not annotate return types unless necessary:
+  - The project relies on inference; only add explicit types for clarity or to satisfy `@ts-expect-error` DOM-lib gaps.
+- `strict: true` is enabled:
+  - All code must pass strict type checking; avoid `any` and ensure null-safety.
+- `allowImportingTsExtensions: true`:
+  - Imports may include the `.ts` extension; keep them consistent within a file.
+- Build scripts are also TypeScript:
+  - `.tools/*.ts` follow the same conventions, not loose Node scripting.
 
 ## References
 

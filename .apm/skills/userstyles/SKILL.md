@@ -89,10 +89,14 @@ All user styles must include a Stylus metadata header.
 
 ## Gotchas
 
-- **Every file needs the Stylus metadata header** — without `==UserStyle==` / `==/UserStyle==`, Stylus won't list or apply the style.
-- **`@version` is semantic** — use `major.minor.patch` (e.g. `1.0.0`), not a single number.
-- **One `@match` per line** — list each URL pattern on its own `@match` line; multiple sites mean multiple lines.
-- **Keep specificity low** — high-specificity selectors make the style hard to override and conflict with site CSS.
+- Every file needs the Stylus metadata header:
+  - Without `==UserStyle==` / `==/UserStyle==`, Stylus won't list or apply the style.
+- `@version` is semantic:
+  - Use `major.minor.patch` (e.g. `1.0.0`), not a single number.
+- One `@match` per line:
+  - List each URL pattern on its own `@match` line; multiple sites mean multiple lines.
+- Keep specificity low:
+  - High-specificity selectors make the style hard to override and conflict with site CSS.
 
 ## References
 

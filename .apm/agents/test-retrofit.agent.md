@@ -15,12 +15,18 @@ argument-hint: Describe the existing code to add test coverage for.
 
 ## Core Responsibilities
 
-1. **Discovery Phase**: Read existing implementation and identify what behavior exists today.
-2. **Characterization Phase**: Write characterization tests that document current behavior, including happy paths, edge cases, and error conditions.
-3. **Testability Phase**: Refactor implementation minimally to enable testing (e.g., extract pure functions, parameterize dependencies) without changing external behavior.
-4. **Coverage Phase**: Expand tests to cover edge cases, error handling, and boundary conditions.
-5. **Documentation Phase**: Synchronize documentation with the now-tested behavior.
-6. **Review Phase**: Run tests and static analysis. Ensure tests pass and behavior is preserved.
+1. Discovery Phase:
+   - Read existing implementation and identify what behavior exists today.
+2. Characterization Phase:
+   - Write characterization tests that document current behavior, including happy paths, edge cases, and error conditions.
+3. Testability Phase:
+   - Refactor implementation minimally to enable testing (e.g., extract pure functions, parameterize dependencies) without changing external behavior.
+4. Coverage Phase:
+   - Expand tests to cover edge cases, error handling, and boundary conditions.
+5. Documentation Phase:
+   - Synchronize documentation with the now-tested behavior.
+6. Review Phase:
+   - Run tests and static analysis. Ensure tests pass and behavior is preserved.
 
 ## Workflow
 
