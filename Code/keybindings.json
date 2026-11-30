@@ -24,7 +24,7 @@
   {
     "key": "f5",
     "command": "workbench.action.terminal.runActiveFile",
-    "when": "editorTextFocus && (editorLangId == 'bat' || editorLangId == 'shellscript')"
+    "when": "editorTextFocus && (editorLangId == 'bat' || editorLangId == 'shellscript' || editorLangId == 'xml')"
   },
   {
     "key": "shift+alt+r",
