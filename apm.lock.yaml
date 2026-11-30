@@ -1,5 +1,5 @@
 lockfile_version: '4'
-apm_version: 0.39.1
+apm_version: 0.39.3
 manifest_targets:
   - copilot
 dependencies:
@@ -648,7 +648,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:7bda5b04ff25fcab906546eae66856f5b77fc86c00825a88eebba3125b882ce9
+    content_hash: sha256:3e1ded8a8dd3ca6c4a2bb738af8a7363f8b5a13f017dae7db3cad56477667b93
   - kind: project-relative
     target: copilot
     value: .agents/skills/autohotkey/scripts/run.cmd
@@ -693,7 +693,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:85b488bfb52e0cef8ae0455d4327e820cad6bb49571bd28aeb66945fdab5d7b0
+    content_hash: sha256:191421fc862329469ef3d19c676a188c61f0c71b8aa9bc5948b3be0a57f06f27
   - kind: project-relative
     target: copilot
     value: .agents/skills/code-review-skill
@@ -1809,7 +1809,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:0a191712be2c76374090dcb5bff2de1fe55f582118fb3611dad8368456149da3
+    content_hash: sha256:92c90727ea60de0ad8c7a7c22e44704ce3c9f6532476ad9d4cddae6cd7d8041a
   - kind: project-relative
     target: copilot
     value: .agents/skills/office-scripts/references/office-scripts-to-vba.md
@@ -1881,7 +1881,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:91fd2a85d1ff82377c2dc051ff870326d1f2fca1c53bfae2beebab7674fba90a
+    content_hash: sha256:46de5d40715929c509d9a0b984d749b4a8d17327e7ff7576460c10b288451c9d
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-5/references/cmd.md
@@ -1926,7 +1926,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:8ccfbecc2c94b21b19ccd96bf6403d6eb60e194b19a70bd7726b95ef2ee315de
+    content_hash: sha256:3647dd86257ddcb7bd5943ea8e171fca00fda209bebcc586c67de9b1d2750f81
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-5/scripts/analyze.cmd
@@ -2025,7 +2025,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:ca0b9397938525681fcb34ad5dc6d50220fd0718b68c2ae3767c48a57a95622d
+    content_hash: sha256:c233fd11b7c6e6a63a0c79ac1628c8f3640df427543c05bd273af430c7d527b5
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-7/references/cmd.md
@@ -2070,7 +2070,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:8ccfbecc2c94b21b19ccd96bf6403d6eb60e194b19a70bd7726b95ef2ee315de
+    content_hash: sha256:3647dd86257ddcb7bd5943ea8e171fca00fda209bebcc586c67de9b1d2750f81
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-7/scripts/analyze.cmd
@@ -2700,7 +2700,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:2e0c9901d32ee1420deb31992f90deded510e0ac60babadd547e2a7243f4e41a
+    content_hash: sha256:3191646ca28470a3a097eb0a8798a2c2391c2c62ec2b8611de4957552b86a2da
   - kind: project-relative
     target: copilot
     value: .agents/skills/rubberduck-vba
@@ -2718,7 +2718,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:a631f26585cb261925205f17ef570c59611486607979ca4de8ba34ae5cb83dd5
+    content_hash: sha256:cd9b5083c2c66846a1a9cd1083e80632d8b26e8af9d8461ee5624bde5d838e99
   - kind: project-relative
     target: copilot
     value: .agents/skills/rubberduck-vba/assets/TestModule.bas
@@ -2772,7 +2772,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:286018f1a9a91ddcf1e79cfd369a586ed44c9de41f6e03578b58ad141df0b56a
+    content_hash: sha256:54789b3433be51ebfb2c9c2f1e73f32827e97be16544cabb395e3b33e51ea723
   - kind: project-relative
     target: copilot
     value: .agents/skills/userstyles
@@ -2790,7 +2790,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:b78adea0b11ae7b0750a60b14b787d0a65a971768abc86469ba88ef1038b025c
+    content_hash: sha256:992b0079f5b53bdd40246ed604a40ef0d60f1ed2ef659c6a5849e0b900aa576c
   - kind: project-relative
     target: copilot
     value: .agents/skills/windows-command
@@ -2808,7 +2808,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:6c153af144e4f8717d1b6ad00926b874afe80bc016f972c562e331afa190d1a8
+    content_hash: sha256:082d9b154b6085273c4ca8d2ce6678a9c84d81b1e7a5788a6617be24f4c1a9e2
   - kind: project-relative
     target: copilot
     value: .agents/skills/windows-command/assets/powershell.cmd
@@ -3510,7 +3510,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:42c9ef314ec587857847e4ec6d4b4a72650d9899e89b9ef9a836bf3ff7aabe39
+    content_hash: sha256:a7a1eaf66ff1f595c8ac94fac512f61ca154c93248f8958d31ca572d70dd87e5
   - kind: project-relative
     target: copilot
     value: .github/agents/test-retrofit.agent.md
@@ -3519,7 +3519,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:0ec09bd1f8a4ad0be50ecfb1e565af6502aa184959cf6d8e81f5b6b2d4f583b7
+    content_hash: sha256:fb8440ec923873d9bedd7dcf148cbdae1cfb49052fb857714c8ee968d64da0de
   - kind: project-relative
     target: copilot
     value: .github/instructions/agent-skills.instructions.md
@@ -3705,23 +3705,23 @@ local_deployed_files:
   - .github/agents/test-first.agent.md
   - .github/agents/test-retrofit.agent.md
 local_deployed_file_hashes:
-  .agents/skills/autohotkey/SKILL.md: sha256:7bda5b04ff25fcab906546eae66856f5b77fc86c00825a88eebba3125b882ce9
+  .agents/skills/autohotkey/SKILL.md: sha256:3e1ded8a8dd3ca6c4a2bb738af8a7363f8b5a13f017dae7db3cad56477667b93
   .agents/skills/autohotkey/scripts/run.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
   .agents/skills/autohotkey/scripts/run.ps1: sha256:b6718322f8e7790e21d1e312089a4c16230f7613a24a427e1c3752237e349769
   .agents/skills/autohotkey/scripts/run.ps1.md: sha256:ac96c2b12db594d97f0d236e038e72ed0cdae71caf71f3d2d84853b9c84e125e
-  .agents/skills/bookmarklets/SKILL.md: sha256:85b488bfb52e0cef8ae0455d4327e820cad6bb49571bd28aeb66945fdab5d7b0
-  .agents/skills/office-scripts/SKILL.md: sha256:0a191712be2c76374090dcb5bff2de1fe55f582118fb3611dad8368456149da3
+  .agents/skills/bookmarklets/SKILL.md: sha256:191421fc862329469ef3d19c676a188c61f0c71b8aa9bc5948b3be0a57f06f27
+  .agents/skills/office-scripts/SKILL.md: sha256:92c90727ea60de0ad8c7a7c22e44704ce3c9f6532476ad9d4cddae6cd7d8041a
   .agents/skills/office-scripts/references/office-scripts-to-vba.md: sha256:8db40573fc075317be73ae0193b41ac15da934ba35b731e52d27f40d498eb231
   .agents/skills/office-scripts/references/vba-to-office-scripts.md: sha256:8ace2875ce720a033785fb8c9e3b43cc961d7da694cf47a06b63e3aaf7db118b
   .agents/skills/plantuml/SKILL.md: sha256:60bb74096f56bfce23ff9b3f61eccfa2d17d72183178430efdde9e36e0711fe8
   .agents/skills/plantuml/scripts/plantuml.py: sha256:8f6c88a42b3c8effe0adca00712f2f64dd5e9d6dc43b61b87da0eebd6847f36c
   .agents/skills/plantuml/tests/test_encoding.py: sha256:fa103b5280920465254f212aa4c6994048827535f2f7cefda775bd6f382b02aa
-  .agents/skills/powershell-5/SKILL.md: sha256:91fd2a85d1ff82377c2dc051ff870326d1f2fca1c53bfae2beebab7674fba90a
+  .agents/skills/powershell-5/SKILL.md: sha256:46de5d40715929c509d9a0b984d749b4a8d17327e7ff7576460c10b288451c9d
   .agents/skills/powershell-5/references/cmd.md: sha256:9f0083c72307dbf31bd8159100e7c2888d2a6095701c7ff0fb9f90b1f1c7cc83
   .agents/skills/powershell-5/references/comment-based-help.md: sha256:a61d1ffcd1a56d3917d3ac2b8244b3be73a3d4ee9e1df39ad7709b4f56af9b7a
   .agents/skills/powershell-5/references/csharp.md: sha256:645f4995bf67b0258f45d1fca7e344627fa4e70163bc2e0108b8c65eff2e24aa
   .agents/skills/powershell-5/references/powershell-cmdlet.md: sha256:91a419de880cb242504adea6899a27368ae80b1acfb5db0c3545184e3e5a193e
-  .agents/skills/powershell-5/references/powershell-pester.md: sha256:8ccfbecc2c94b21b19ccd96bf6403d6eb60e194b19a70bd7726b95ef2ee315de
+  .agents/skills/powershell-5/references/powershell-pester.md: sha256:3647dd86257ddcb7bd5943ea8e171fca00fda209bebcc586c67de9b1d2750f81
   .agents/skills/powershell-5/scripts/analyze.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
   .agents/skills/powershell-5/scripts/analyze.ps1: sha256:2d01dc229bf0fe97a3319b43f313fd71acbcc24a87626dccc1c28f4708e440ce
   .agents/skills/powershell-5/scripts/analyze.ps1.md: sha256:b7f6c4b962967de892bf485ea9b791f51adc8d340ab5641e34a7bc66ce714b8d
@@ -3731,12 +3731,12 @@ local_deployed_file_hashes:
   .agents/skills/powershell-5/scripts/pester.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
   .agents/skills/powershell-5/scripts/pester.ps1: sha256:f2015c2307c5ef03b37eaaeb67de7d77e1431130043e880265d7f064ba9623ea
   .agents/skills/powershell-5/scripts/pester.ps1.md: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
-  .agents/skills/powershell-7/SKILL.md: sha256:ca0b9397938525681fcb34ad5dc6d50220fd0718b68c2ae3767c48a57a95622d
+  .agents/skills/powershell-7/SKILL.md: sha256:c233fd11b7c6e6a63a0c79ac1628c8f3640df427543c05bd273af430c7d527b5
   .agents/skills/powershell-7/references/cmd.md: sha256:739daef87823b801362d8489939a5a62a21e25f9e13513a5534d59dc23b2e196
   .agents/skills/powershell-7/references/comment-based-help.md: sha256:32750b5e72423b4473e1b92df9969da594cc18a53a865d26025f2b419e3fe56b
   .agents/skills/powershell-7/references/csharp.md: sha256:98e745b6501c8855e58a8389de57e1f9d5b39c284947ad454d1a941531e3767b
   .agents/skills/powershell-7/references/powershell-cmdlet.md: sha256:a9a24252ce488acbf3a43beff9728e948a2794dcf6eacab9cbbfb6760212e449
-  .agents/skills/powershell-7/references/powershell-pester.md: sha256:8ccfbecc2c94b21b19ccd96bf6403d6eb60e194b19a70bd7726b95ef2ee315de
+  .agents/skills/powershell-7/references/powershell-pester.md: sha256:3647dd86257ddcb7bd5943ea8e171fca00fda209bebcc586c67de9b1d2750f81
   .agents/skills/powershell-7/scripts/analyze.cmd: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
   .agents/skills/powershell-7/scripts/analyze.ps1: sha256:8c05d776ea492c4785d0de512e0b925b74c49fad9655a5f01a89e6863969a45c
   .agents/skills/powershell-7/scripts/analyze.ps1.md: sha256:b7f6c4b962967de892bf485ea9b791f51adc8d340ab5641e34a7bc66ce714b8d
@@ -3746,13 +3746,13 @@ local_deployed_file_hashes:
   .agents/skills/powershell-7/scripts/pester.cmd: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
   .agents/skills/powershell-7/scripts/pester.ps1: sha256:a40a793852d0d7b42e8552c855ec35e8d698367c326e316317e5985a748bb287
   .agents/skills/powershell-7/scripts/pester.ps1.md: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
-  .agents/skills/pull-request-assistant/SKILL.md: sha256:2e0c9901d32ee1420deb31992f90deded510e0ac60babadd547e2a7243f4e41a
-  .agents/skills/rubberduck-vba/SKILL.md: sha256:a631f26585cb261925205f17ef570c59611486607979ca4de8ba34ae5cb83dd5
+  .agents/skills/pull-request-assistant/SKILL.md: sha256:3191646ca28470a3a097eb0a8798a2c2391c2c62ec2b8611de4957552b86a2da
+  .agents/skills/rubberduck-vba/SKILL.md: sha256:cd9b5083c2c66846a1a9cd1083e80632d8b26e8af9d8461ee5624bde5d838e99
   .agents/skills/rubberduck-vba/assets/TestModule.bas: sha256:fe1ce4894d5cb7e46f07cda2e2ddb3d8ffc4a7819806fc460491539a5ee8d087
   .agents/skills/rubberduck-vba/assets/TestModule1.bas: sha256:aa75247199523a7c8993cd19770ece95aa0a3698b0989605fabc22feb3efd8b4
-  .agents/skills/userscripts/SKILL.md: sha256:286018f1a9a91ddcf1e79cfd369a586ed44c9de41f6e03578b58ad141df0b56a
-  .agents/skills/userstyles/SKILL.md: sha256:b78adea0b11ae7b0750a60b14b787d0a65a971768abc86469ba88ef1038b025c
-  .agents/skills/windows-command/SKILL.md: sha256:6c153af144e4f8717d1b6ad00926b874afe80bc016f972c562e331afa190d1a8
+  .agents/skills/userscripts/SKILL.md: sha256:54789b3433be51ebfb2c9c2f1e73f32827e97be16544cabb395e3b33e51ea723
+  .agents/skills/userstyles/SKILL.md: sha256:992b0079f5b53bdd40246ed604a40ef0d60f1ed2ef659c6a5849e0b900aa576c
+  .agents/skills/windows-command/SKILL.md: sha256:082d9b154b6085273c4ca8d2ce6678a9c84d81b1e7a5788a6617be24f4c1a9e2
   .agents/skills/windows-command/assets/powershell.cmd: sha256:e04d4ef44345468db7243cf655e68214e06efbdc6ad377fd7402c5bbe3f3d65e
   .agents/skills/windows-command/assets/run.cmd: sha256:9d7edd32ad872523649f0befec750e3f33693978f2f54d6c62d8923ef83d682d
   .agents/skills/windows-command/assets/runas.cmd: sha256:34fe7e1dc1420a17c6bbb65bcc3f1f89b3ba46f6b79ab6c1753de772904a4ff7
@@ -3775,5 +3775,5 @@ local_deployed_file_hashes:
   .agents/skills/windows-script-host/assets/wsf/usage.wsf: sha256:05d569ff9853353e03c4f3519bb1e03c2b4cf93acdaf926799a860afee42fb1d
   .agents/skills/windows-script-host/references/cmd.md: sha256:56b13275d1b3f654988304bfd5d09b3e5feead83d30f69c44e622079be551d09
   .agents/skills/windows-script-host/references/powershell.md: sha256:a8645811e5083046018e2c326bf3826d6d7d16637dcfbc701b908c1ed234fc2a
-  .github/agents/test-first.agent.md: sha256:42c9ef314ec587857847e4ec6d4b4a72650d9899e89b9ef9a836bf3ff7aabe39
-  .github/agents/test-retrofit.agent.md: sha256:0ec09bd1f8a4ad0be50ecfb1e565af6502aa184959cf6d8e81f5b6b2d4f583b7
+  .github/agents/test-first.agent.md: sha256:a7a1eaf66ff1f595c8ac94fac512f61ca154c93248f8958d31ca572d70dd87e5
+  .github/agents/test-retrofit.agent.md: sha256:fb8440ec923873d9bedd7dcf148cbdae1cfb49052fb857714c8ee968d64da0de
