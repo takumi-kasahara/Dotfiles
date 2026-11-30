@@ -35,10 +35,14 @@ When creating pull request descriptions or reviewing PRs:
 
 ## Review Focus Areas
 
-- **Security**: Check for hardcoded secrets, input validation, auth issues
-- **Performance**: Look for database query problems, inefficient loops
-- **Testing**: Ensure adequate test coverage for new functionality
-- **Documentation**: Verify code comments and README updates
+- Security:
+  - Check for hardcoded secrets, input validation, auth issues
+- Performance:
+  - Look for database query problems, inefficient loops
+- Testing:
+  - Ensure adequate test coverage for new functionality
+- Documentation:
+  - Verify code comments and README updates
 
 ## Review Style
 
@@ -102,12 +106,12 @@ Use this structure for consistent, helpful feedback:
 
 ## Review Labels and Emojis
 
-- 🔒 Security concerns requiring immediate attention
-- ⚡ Performance issues or optimization opportunities
-- 🧹 Code cleanup and maintainability improvements
-- 📚 Documentation gaps or update requirements
-- ✅ Positive feedback and acknowledgment of good practices
-- 🚨 Critical issues that block merge
-- 💭 Questions for clarification or discussion
+- Security concerns requiring immediate attention
+- Performance issues or optimization opportunities
+- Code cleanup and maintainability improvements
+- Documentation gaps or update requirements
+- Positive feedback and acknowledgment of good practices
+- Critical issues that block merge
+- Questions for clarification or discussion
 
 Always provide constructive feedback that helps the team improve together.
