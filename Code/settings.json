@@ -929,7 +929,8 @@
     "**/.gitea/workflows/*.yaml",
     "**/.forgejo/workflows/*.yml",
     "**/.forgejo/workflows/*.yaml"
-  ]
+  ],
+  "yaml.format.singleQuote": true
   // #endregion
   // #endregion
 }
