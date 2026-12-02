@@ -49,10 +49,17 @@
     - NG: `Mock -CommandName Get-Item -MockWith { [System.IO.FileInfo]::new('C:\file.txt') }`
 - Use `-ParameterFilter` to simulate behavior for specific arguments. This avoids needing `param()` inside `-MockWith`.
   - Example: `Mock -CommandName Get-Item -ParameterFilter { $Path -eq '*.txt' }`
+- `Mock` requires the command to be discoverable. Native applications on `PATH` can be mocked directly; define a same-named stub function when the executable is unavailable in the test environment.
+  - Example: `Set-Item -LiteralPath 'Function:\cmd.exe' -Value { $args }` makes `cmd.exe` resolvable as a function, so `Mock -CommandName 'cmd.exe'` works.
+- Native applications have no named parameters. Use `$args` inside `-MockWith` and `-ParameterFilter`.
+
+### Resources
+
+- [Mock](https://pester.dev/docs/commands/Mock)
+- [Mocking with Pester](https://pester.dev/docs/usage/mocking)
 
 ## Resources
 
 - [Pester](https://pester.dev/)
 - [Pester Configuration](https://pester.dev/docs/usage/configuration/)
-- [Should-* assertions](https://pester.dev/docs/assertions/should-command)
-- [Mock](https://pester.dev/docs/commands/Mock)
+- [Should-*](https://pester.dev/docs/assertions/should-command)
