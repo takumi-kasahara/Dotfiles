@@ -261,10 +261,6 @@
   "dotnet.testWindow.discoverTestsFromSource": true,
   "dotnetAcquisitionExtension.enablePreviewFeatures": true,
   "nuget.includePrereleasePackageVersions": true,
-  "omnisharp.enableAsyncCompletion": true,
-  "omnisharp.enableDecompilationSupport": true,
-  "omnisharp.enableLspDriver": true,
-  "omnisharp.enableMsBuildLoadProjectsOnDemand": true,
   // #endregion
   // #region powershell
   "powershell.buttons.showPanelMovementButtons": true,
