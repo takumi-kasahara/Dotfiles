@@ -1,12 +1,12 @@
 lockfile_version: '4'
-apm_version: 0.39.3
+apm_version: 0.39.4
 manifest_targets:
   - copilot
 dependencies:
   - repo_url: anthropics/skills
     name: docx
     host: github.com
-    resolved_commit: e4bb5d960d87126ff3b3a8af1a104b7db67560ba
+    resolved_commit: c82f95bc9d46711013adb11f692bcd915f559ce0
     version: unknown
     virtual_path: skills/docx
     is_virtual: true
@@ -140,7 +140,7 @@ dependencies:
   - repo_url: anthropics/skills
     name: pptx
     host: github.com
-    resolved_commit: e4bb5d960d87126ff3b3a8af1a104b7db67560ba
+    resolved_commit: c82f95bc9d46711013adb11f692bcd915f559ce0
     version: unknown
     virtual_path: skills/pptx
     is_virtual: true
@@ -268,7 +268,7 @@ dependencies:
   - repo_url: anthropics/skills
     name: xlsx
     host: github.com
-    resolved_commit: e4bb5d960d87126ff3b3a8af1a104b7db67560ba
+    resolved_commit: c82f95bc9d46711013adb11f692bcd915f559ce0
     version: unknown
     virtual_path: skills/xlsx
     is_virtual: true
@@ -496,11 +496,10 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: awesome-copilot-agent-skills
     host: github.com
-    resolved_commit: 93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf
+    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
     version: 1.0.0
     virtual_path: instructions/agent-skills.instructions.md
     is_virtual: true
-    package_type: apm_package
     deployed_files:
       - .github/instructions/agent-skills.instructions.md
     deployed_file_hashes:
@@ -509,11 +508,10 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: awesome-copilot-agents
     host: github.com
-    resolved_commit: 93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf
+    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
     version: 1.0.0
     virtual_path: instructions/agents.instructions.md
     is_virtual: true
-    package_type: apm_package
     deployed_files:
       - .github/instructions/agents.instructions.md
     deployed_file_hashes:
@@ -522,11 +520,10 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: awesome-copilot-instructions
     host: github.com
-    resolved_commit: 93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf
+    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
     version: 1.0.0
     virtual_path: instructions/instructions.instructions.md
     is_virtual: true
-    package_type: apm_package
     deployed_files:
       - .github/instructions/instructions.instructions.md
     deployed_file_hashes:
@@ -535,11 +532,10 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: awesome-copilot-markdown
     host: github.com
-    resolved_commit: 93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf
+    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
     version: 1.0.0
     virtual_path: instructions/markdown.instructions.md
     is_virtual: true
-    package_type: apm_package
     deployed_files:
       - .github/instructions/markdown.instructions.md
     deployed_file_hashes:
@@ -548,11 +544,10 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: awesome-copilot-prompt
     host: github.com
-    resolved_commit: 93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf
+    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
     version: 1.0.0
     virtual_path: instructions/prompt.instructions.md
     is_virtual: true
-    package_type: apm_package
     deployed_files:
       - .github/instructions/prompt.instructions.md
     deployed_file_hashes:
@@ -561,7 +556,7 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: conventional-branch
     host: github.com
-    resolved_commit: 93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf
+    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
     version: unknown
     virtual_path: skills/conventional-branch
     is_virtual: true
@@ -581,7 +576,7 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: conventional-commit
     host: github.com
-    resolved_commit: 93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf
+    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
     version: unknown
     virtual_path: skills/conventional-commit
     is_virtual: true
