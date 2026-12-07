@@ -4,4 +4,15 @@
       "path": ".",
     },
   ],
+  "settings": {
+    "github.copilot.chat.commitMessageGeneration.instructions": [
+      { "file": ".agents/skills/conventional-commit/SKILL.md" },
+    ],
+    "github.copilot.chat.pullRequestDescriptionGeneration.instructions": [
+      { "file": ".agents/skills/pull-request-assistant/SKILL.md" },
+    ],
+    "github.copilot.chat.reviewSelection.instructions": [
+      { "file": ".agents/skills/code-reviewer/SKILL.md" },
+    ],
+  },
 }
