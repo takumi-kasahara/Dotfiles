@@ -171,12 +171,6 @@ Source('.\Code\mcp.json', '.mcp.json').
 Destination($env:USERPROFILE).
 Install()
 
-# Eclipsecod
-[Installer]::new().
-Source('.\Eclipse\*.json').
-Destination(($env:USERPROFILE | Join-Path -ChildPath '.theia-ide')).
-Install()
-
 # ILSpy
 [Installer]::new().
 Source('.\ICSharpCode\ILSpy.xml').
