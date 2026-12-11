@@ -379,6 +379,8 @@ user_pref("browser.urlbar.suggest.trending", false);
 user_pref("permissions.default.camera", 2);               // 2: Disabled
 user_pref("permissions.default.desktop-notification", 2); // 2: Disabled
 user_pref("permissions.default.geo", 2);                  // 2: Disabled
+user_pref("permissions.default.local-network", 2);        // 2: Disabled
+user_pref("permissions.default.loopback-network", 2);     // 2: Disabled
 user_pref("permissions.default.microphone", 2);           // 2: Disabled
 user_pref("permissions.default.xr", 2);                   // 2: Disabled
 // #endregion
