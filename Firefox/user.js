@@ -80,7 +80,6 @@ user_pref("privacy.firstparty.isolate", false);
 user_pref("privacy.globalprivacycontrol.enabled", true);
 user_pref("privacy.history.custom", true);
 user_pref("privacy.resistFingerprinting", false);
-user_pref("privacy.sanitize.pending", "[{\"id\":\"shutdown\",\"itemsToClear\":[\"cache\",\"formdata\",\"siteSettings\"],\"options\":{}}]");
 user_pref("privacy.sanitize.sanitizeOnShutdown", true);
 user_pref("privacy.trackingprotection.cryptomining.enabled", true);
 user_pref("privacy.trackingprotection.emailtracking.enabled", true);
@@ -342,7 +341,6 @@ user_pref("browser.search.openintab", true); // Open search results in a new tab
  */
 user_pref("browser.startup.page", 3);
 user_pref("browser.tabs.closeWindowWithLastTab", false);
-user_pref("browser.tabs.dragDrop.createGroup.enabled", false);
 user_pref("browser.tabs.groups.enabled", false);
 user_pref("browser.tabs.groups.smart.userEnabled", false);
 user_pref("browser.tabs.hoverPreview.showThumbnails", false);
