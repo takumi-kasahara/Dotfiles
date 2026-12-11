@@ -20,7 +20,6 @@ alias ll='ls -alF'
 alias cls='clear'
 alias g='git'
 alias h='history'
-alias restart='taskkill -IM explorer -F >/dev/null && start explorer'
 
 if [[ -n "${WSL_DISTRO_NAME:-}" ]]; then
   ex() { for p in "$@"; do explorer "$(wslpath -a -w "$p")"; done; }
