@@ -14,7 +14,7 @@
   "experimentalFeatures": {
     "directMSI": true,
     "fonts": true,
-    "resume": true,
-    "sourcePriority": true
+    "interactivePackageSelection": true,
+    "resume": true
   }
 }
