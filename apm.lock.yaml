@@ -1,5 +1,5 @@
 lockfile_version: '4'
-apm_version: 0.39.4
+apm_version: 0.40.2
 manifest_targets:
   - copilot
 dependencies:
@@ -386,11 +386,10 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: awesome-copilot-agent-skills
     host: github.com
-    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
+    resolved_commit: 958c367209df27c24445c21f96f20eb83fa75c47
     version: 1.0.0
     virtual_path: instructions/agent-skills.instructions.md
     is_virtual: true
-    package_type: apm_package
     deployed_files:
       - .github/instructions/agent-skills.instructions.md
     deployed_file_hashes:
@@ -399,11 +398,10 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: awesome-copilot-agents
     host: github.com
-    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
+    resolved_commit: 958c367209df27c24445c21f96f20eb83fa75c47
     version: 1.0.0
     virtual_path: instructions/agents.instructions.md
     is_virtual: true
-    package_type: apm_package
     deployed_files:
       - .github/instructions/agents.instructions.md
     deployed_file_hashes:
@@ -412,11 +410,10 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: awesome-copilot-instructions
     host: github.com
-    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
+    resolved_commit: 958c367209df27c24445c21f96f20eb83fa75c47
     version: 1.0.0
     virtual_path: instructions/instructions.instructions.md
     is_virtual: true
-    package_type: apm_package
     deployed_files:
       - .github/instructions/instructions.instructions.md
     deployed_file_hashes:
@@ -425,11 +422,10 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: awesome-copilot-prompt
     host: github.com
-    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
+    resolved_commit: 958c367209df27c24445c21f96f20eb83fa75c47
     version: 1.0.0
     virtual_path: instructions/prompt.instructions.md
     is_virtual: true
-    package_type: apm_package
     deployed_files:
       - .github/instructions/prompt.instructions.md
     deployed_file_hashes:
@@ -438,7 +434,7 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: conventional-branch
     host: github.com
-    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
+    resolved_commit: 958c367209df27c24445c21f96f20eb83fa75c47
     version: unknown
     virtual_path: skills/conventional-branch
     is_virtual: true
@@ -458,7 +454,7 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: conventional-commit
     host: github.com
-    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
+    resolved_commit: 958c367209df27c24445c21f96f20eb83fa75c47
     version: unknown
     virtual_path: skills/conventional-commit
     is_virtual: true
@@ -552,7 +548,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:ac96c2b12db594d97f0d236e038e72ed0cdae71caf71f3d2d84853b9c84e125e
+    content_hash: sha256:8b833df5a3c83976b3028cd75ed7b7310cd04c7060fb266ff7ed014122879bce
   - kind: project-relative
     target: copilot
     value: .agents/skills/bookmarklets
@@ -1389,7 +1385,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:b7f6c4b962967de892bf485ea9b791f51adc8d340ab5641e34a7bc66ce714b8d
+    content_hash: sha256:b081ff726b4980b143179cda28dc75fcbe8ee411cc57b680d4b3d6eaf940d6f0
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-5/scripts/parse.cmd
@@ -1416,7 +1412,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:10ae16ae6eb6d52df8e6595024a529f88aa264e278afbf690dd9c1470fbaafc9
+    content_hash: sha256:1f59416e16e8b1c0f51c3ef0f2d9e4424ddc195b7c2e3aa5315c3791c7cd50ab
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-5/scripts/pester.cmd
@@ -1443,7 +1439,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
+    content_hash: sha256:24595b2a6c090d44e05d55dc6896ddfa683e8d30499f530a5103c5fc398d0dc3
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-7
@@ -1533,7 +1529,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:b7f6c4b962967de892bf485ea9b791f51adc8d340ab5641e34a7bc66ce714b8d
+    content_hash: sha256:b081ff726b4980b143179cda28dc75fcbe8ee411cc57b680d4b3d6eaf940d6f0
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-7/scripts/parse.cmd
@@ -1560,7 +1556,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:6b53462b2d40708c02fc68888f9a6885a38e806a353f7f82ef3182fad65c59d2
+    content_hash: sha256:ab241d3d68427848e3d9469430cf27f1379f72900e56044e1b8395e2feaab6fa
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-7/scripts/pester.cmd
@@ -1587,7 +1583,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
+    content_hash: sha256:24595b2a6c090d44e05d55dc6896ddfa683e8d30499f530a5103c5fc398d0dc3
   - kind: project-relative
     target: copilot
     value: .agents/skills/pptx
@@ -3010,18 +3006,8 @@ deployments:
       - .
     active_owner: .
     content_hash: sha256:0bac3fbf3d347402b844c037a268f26faec2738fbc41d49cd7d50c251e96b6d5
-  - kind: uri
-    target: mcp
-    value: textlint
-    runtime: copilot
-    scope: project
-    owners:
-      - .
-    active_owner: .
-    content_hash: sha256:2175d4d89e3e8b58fc215cc9d537418084739dff1f019b53e97c150b95056cf5
 mcp_servers:
   - github-ghas-tools
-  - textlint
 mcp_configs:
   github-ghas-tools:
     name: github-ghas-tools
@@ -3031,19 +3017,9 @@ mcp_configs:
       X-MCP-Toolsets: code_security,secret_protection,security_advisories,dependabot
       X-MCP-Tools: run_secret_scanning
     url: https://api.githubcopilot.com/mcp/
-  textlint:
-    name: textlint
-    transport: stdio
-    args:
-      - --yes
-      - textlint
-      - --mcp
-    registry: false
-    command: npx
 mcp_target_servers:
   copilot:
     - github-ghas-tools
-    - textlint
 mcp_config_provenance:
   github-ghas-tools: github/advanced-security
 local_deployed_files:
@@ -3137,7 +3113,7 @@ local_deployed_file_hashes:
   .agents/skills/autohotkey/SKILL.md: sha256:3e1ded8a8dd3ca6c4a2bb738af8a7363f8b5a13f017dae7db3cad56477667b93
   .agents/skills/autohotkey/scripts/run.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
   .agents/skills/autohotkey/scripts/run.ps1: sha256:b6718322f8e7790e21d1e312089a4c16230f7613a24a427e1c3752237e349769
-  .agents/skills/autohotkey/scripts/run.ps1.md: sha256:ac96c2b12db594d97f0d236e038e72ed0cdae71caf71f3d2d84853b9c84e125e
+  .agents/skills/autohotkey/scripts/run.ps1.md: sha256:8b833df5a3c83976b3028cd75ed7b7310cd04c7060fb266ff7ed014122879bce
   .agents/skills/bookmarklets/SKILL.md: sha256:191421fc862329469ef3d19c676a188c61f0c71b8aa9bc5948b3be0a57f06f27
   .agents/skills/code-reviewer/SKILL.md: sha256:8ae62ec4a6f8e214e8db31a53b385a6103364d361cdad7f5f3adc095a2e409f6
   .agents/skills/office-scripts/SKILL.md: sha256:92c90727ea60de0ad8c7a7c22e44704ce3c9f6532476ad9d4cddae6cd7d8041a
@@ -3154,13 +3130,13 @@ local_deployed_file_hashes:
   .agents/skills/powershell-5/references/powershell-pester.md: sha256:3647dd86257ddcb7bd5943ea8e171fca00fda209bebcc586c67de9b1d2750f81
   .agents/skills/powershell-5/scripts/analyze.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
   .agents/skills/powershell-5/scripts/analyze.ps1: sha256:2d01dc229bf0fe97a3319b43f313fd71acbcc24a87626dccc1c28f4708e440ce
-  .agents/skills/powershell-5/scripts/analyze.ps1.md: sha256:b7f6c4b962967de892bf485ea9b791f51adc8d340ab5641e34a7bc66ce714b8d
+  .agents/skills/powershell-5/scripts/analyze.ps1.md: sha256:b081ff726b4980b143179cda28dc75fcbe8ee411cc57b680d4b3d6eaf940d6f0
   .agents/skills/powershell-5/scripts/parse.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
   .agents/skills/powershell-5/scripts/parse.ps1: sha256:b4bb5857a893cf9ed1b7c5be0be1e5f97089dd2bfbf45a441d8c07460e33f636
-  .agents/skills/powershell-5/scripts/parse.ps1.md: sha256:10ae16ae6eb6d52df8e6595024a529f88aa264e278afbf690dd9c1470fbaafc9
+  .agents/skills/powershell-5/scripts/parse.ps1.md: sha256:1f59416e16e8b1c0f51c3ef0f2d9e4424ddc195b7c2e3aa5315c3791c7cd50ab
   .agents/skills/powershell-5/scripts/pester.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
   .agents/skills/powershell-5/scripts/pester.ps1: sha256:f2015c2307c5ef03b37eaaeb67de7d77e1431130043e880265d7f064ba9623ea
-  .agents/skills/powershell-5/scripts/pester.ps1.md: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
+  .agents/skills/powershell-5/scripts/pester.ps1.md: sha256:24595b2a6c090d44e05d55dc6896ddfa683e8d30499f530a5103c5fc398d0dc3
   .agents/skills/powershell-7/SKILL.md: sha256:c233fd11b7c6e6a63a0c79ac1628c8f3640df427543c05bd273af430c7d527b5
   .agents/skills/powershell-7/references/cmd.md: sha256:739daef87823b801362d8489939a5a62a21e25f9e13513a5534d59dc23b2e196
   .agents/skills/powershell-7/references/comment-based-help.md: sha256:32750b5e72423b4473e1b92df9969da594cc18a53a865d26025f2b419e3fe56b
@@ -3169,13 +3145,13 @@ local_deployed_file_hashes:
   .agents/skills/powershell-7/references/powershell-pester.md: sha256:3647dd86257ddcb7bd5943ea8e171fca00fda209bebcc586c67de9b1d2750f81
   .agents/skills/powershell-7/scripts/analyze.cmd: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
   .agents/skills/powershell-7/scripts/analyze.ps1: sha256:8c05d776ea492c4785d0de512e0b925b74c49fad9655a5f01a89e6863969a45c
-  .agents/skills/powershell-7/scripts/analyze.ps1.md: sha256:b7f6c4b962967de892bf485ea9b791f51adc8d340ab5641e34a7bc66ce714b8d
+  .agents/skills/powershell-7/scripts/analyze.ps1.md: sha256:b081ff726b4980b143179cda28dc75fcbe8ee411cc57b680d4b3d6eaf940d6f0
   .agents/skills/powershell-7/scripts/parse.cmd: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
   .agents/skills/powershell-7/scripts/parse.ps1: sha256:0a86598ab8027276fabd83e1b1f519c52b8ddf9365b1cf9ee9e3ad0c41a2eeef
-  .agents/skills/powershell-7/scripts/parse.ps1.md: sha256:6b53462b2d40708c02fc68888f9a6885a38e806a353f7f82ef3182fad65c59d2
+  .agents/skills/powershell-7/scripts/parse.ps1.md: sha256:ab241d3d68427848e3d9469430cf27f1379f72900e56044e1b8395e2feaab6fa
   .agents/skills/powershell-7/scripts/pester.cmd: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
   .agents/skills/powershell-7/scripts/pester.ps1: sha256:a40a793852d0d7b42e8552c855ec35e8d698367c326e316317e5985a748bb287
-  .agents/skills/powershell-7/scripts/pester.ps1.md: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
+  .agents/skills/powershell-7/scripts/pester.ps1.md: sha256:24595b2a6c090d44e05d55dc6896ddfa683e8d30499f530a5103c5fc398d0dc3
   .agents/skills/pull-request-assistant/SKILL.md: sha256:3191646ca28470a3a097eb0a8798a2c2391c2c62ec2b8611de4957552b86a2da
   .agents/skills/rubberduck-vba/SKILL.md: sha256:cd9b5083c2c66846a1a9cd1083e80632d8b26e8af9d8461ee5624bde5d838e99
   .agents/skills/rubberduck-vba/assets/TestModule.bas: sha256:fe1ce4894d5cb7e46f07cda2e2ddb3d8ffc4a7819806fc460491539a5ee8d087
