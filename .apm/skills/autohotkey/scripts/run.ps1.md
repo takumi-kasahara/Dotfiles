@@ -4,7 +4,7 @@ external help file: run.ps1-Help.xml
 HelpUri: ''
 Locale: ja-JP
 Module Name: ''
-ms.date: 11/09/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: run.ps1
 ---
@@ -21,7 +21,7 @@ Runs one or more AutoHotkey v2 scripts via AutoHotkey.exe.
 
 ```
 run.ps1 [-Path] <string[]> [-Include <string[]>] [-Exclude <string[]>] [-Recurse]
- [-Switches <string[]>] [-ArgumentList <string[]>]
+ [-Switches <string[]>] [-ArgumentList <string[]>] [<CommonParameters>]
 ```
 
 ## ALIASES

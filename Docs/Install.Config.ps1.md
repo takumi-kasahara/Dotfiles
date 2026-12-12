@@ -4,7 +4,7 @@ external help file: Install.Config.ps1-Help.xml
 HelpUri: ''
 Locale: ja-JP
 Module Name: ''
-ms.date: 11/09/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: Install.Config.ps1
 ---
@@ -20,7 +20,7 @@ Installs personal configuration files and application settings.
 ### __AllParameterSets
 
 ```
-Install.Config.ps1 [-SymLink] [-Force]
+Install.Config.ps1 [-SymLink] [-Force] [<CommonParameters>]
 ```
 
 ## ALIASES

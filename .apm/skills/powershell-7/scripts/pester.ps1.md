@@ -4,7 +4,7 @@ external help file: pester.ps1-Help.xml
 HelpUri: ''
 Locale: ja-JP
 Module Name: ''
-ms.date: 11/09/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: pester.ps1
 ---
@@ -21,7 +21,7 @@ Runs Pester tests for a specified script or module.
 
 ```
 pester.ps1 [-Path] <string> [-TagFilter <string[]>] [-ExcludeTagFilter <string[]>]
- [-LineNumber <int>] [-PassThru] [-Parallel]
+ [-LineNumber <int>] [-PassThru] [-Parallel] [<CommonParameters>]
 ```
 
 ## ALIASES

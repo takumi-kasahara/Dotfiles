@@ -4,7 +4,7 @@ external help file: analyze.ps1-Help.xml
 HelpUri: ''
 Locale: ja-JP
 Module Name: ''
-ms.date: 11/09/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: analyze.ps1
 ---
@@ -21,6 +21,7 @@ Runs PSScriptAnalyzer on the specified path.
 
 ```
 analyze.ps1 [-Path] <string[]> [-Recurse] [-Settings <string>] [-OutputPath <string>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
