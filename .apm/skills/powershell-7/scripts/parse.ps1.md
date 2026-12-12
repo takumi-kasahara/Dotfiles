@@ -4,7 +4,7 @@ external help file: parse.ps1-Help.xml
 HelpUri: ''
 Locale: ja-JP
 Module Name: ''
-ms.date: 11/09/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: parse.ps1
 ---
@@ -21,7 +21,7 @@ Parses PowerShell files and reports syntax errors.
 
 ```
 parse.ps1 [-Path] <string[]> [-Include <string[]>] [-Exclude <string[]>] [-Recurse]
- [-OutputPath <string>]
+ [-OutputPath <string>] [<CommonParameters>]
 ```
 
 ## ALIASES
