@@ -7,7 +7,10 @@
     dotMatchesNewline="no" isSearch2ButtonsMode="yes" regexBackward4PowerUser="no"
     fifProjectPanel1="no" fifProjectPanel2="no" fifProjectPanel3="no" bookmarkLine="no" purge="no"
     incrementalMatchCase="no" incrementalHighlightAll="no" incrementalCount="yes"
-    findDlgHighlightMatches="no" incrementalSearchBarAtTop="no" />
+    findDlgHighlightMatches="no" incrementalSearchBarAtTop="no">
+    <Filter name="" />
+    <Replace name="" />
+  </FindHistory>
   <FileBrowser />
   <History nbMaxFile="0" inSubMenu="no" customLength="-1" />
   <ProjectPanels>
