@@ -49,7 +49,7 @@ For .NET object construction, prefer using the `new` method of the class over `N
 
 - Example:
   - OK: `[System.IO.FileInfo]::new('C:\folder\file.txt')`
-  - NG: `New-Object System.IO.FileInfo 'C:\folder\file.txt'`
+  - NG: `New-Object -TypeName System.IO.FileInfo -ArgumentList 'C:\folder\file.txt'`
 
 #### References
 
@@ -141,8 +141,8 @@ Do not use `+` for string concatenation.
 
 #### Examples
 
-- OK: `git log --oneline | Select-Object -First 1 -Wait`
-- NG: `git log --oneline | Select-Object -First 1`
+- OK: `git.exe log --oneline | Select-Object -First 1 -Wait`
+- NG: `git.exe log --oneline | Select-Object -First 1`
 
 #### References
 
