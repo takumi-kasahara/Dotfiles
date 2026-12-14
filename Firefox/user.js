@@ -80,7 +80,6 @@ user_pref("privacy.firstparty.isolate", false);
 user_pref("privacy.globalprivacycontrol.enabled", true);
 user_pref("privacy.history.custom", true);
 user_pref("privacy.resistFingerprinting", false);
-user_pref("privacy.sanitize.pending", "[{\"id\":\"shutdown\",\"itemsToClear\":[\"cache\",\"formdata\",\"siteSettings\"],\"options\":{}}]");
 user_pref("privacy.sanitize.sanitizeOnShutdown", true);
 user_pref("privacy.trackingprotection.cryptomining.enabled", true);
 user_pref("privacy.trackingprotection.emailtracking.enabled", true);
@@ -327,9 +326,7 @@ user_pref("browser.link.open_newwindow", 3);
  * 2: don't divert window.open with features
  */
 user_pref("browser.link.open_newwindow.restriction", 2);
-user_pref("browser.ml.linkPreview.enabled", false);
-user_pref("browser.ml.linkPreview.longPress", false);
-user_pref("browser.ml.linkPreview.optin", false);
+user_pref("browser.ml.linkPreview.optin", true);
 user_pref("browser.newtabpage.enabled", true);
 user_pref("browser.search.context.loadInBackground", true); // Open links in background.
 user_pref("browser.search.openintab", true); // Open search results in a new tab.
@@ -342,7 +339,6 @@ user_pref("browser.search.openintab", true); // Open search results in a new tab
  */
 user_pref("browser.startup.page", 3);
 user_pref("browser.tabs.closeWindowWithLastTab", false);
-user_pref("browser.tabs.dragDrop.createGroup.enabled", false);
 user_pref("browser.tabs.groups.enabled", false);
 user_pref("browser.tabs.groups.smart.userEnabled", false);
 user_pref("browser.tabs.hoverPreview.showThumbnails", false);
@@ -423,6 +419,9 @@ user_pref("network.http.idempotencyKey.enabled", true);                       /*
 user_pref("security.integrity_policy.stylesheet.enabled", true);              /** @see {@link https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#security.integrity_policy.stylesheet.enabled} */
 // #endregion
 // #region Firefox Nightly
+user_pref("browser.highlightToSearch.copy.enabled", true);
+user_pref("browser.highlightToSearch.enabled", true);
+user_pref("browser.highlightToSearch.search.enabled", true);
 user_pref("browser.ipProtection.autoRestoreEnabled", true);
 user_pref("browser.ipProtection.autoStartEnabled", true);
 user_pref("browser.ipProtection.autoStartPrivateEnabled", true);
