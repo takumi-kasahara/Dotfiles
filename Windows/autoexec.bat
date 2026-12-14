@@ -41,7 +41,6 @@
   @doskey logout=sudo shutdown /l /soft
   @doskey reboot=sudo shutdown /g /soft
 )
-@doskey restart=taskkill.exe /IM explorer.exe /F $Gnul $T$T start explorer.exe
 
 @doskey cinst=sudo choco install $1 --accept-license --pre $2 $3 $4 $5 $6 $7 $8 $9
 @doskey cremove=sudo choco uninstall $1 --all-versions $2 $3 $4 $5 $6 $7 $8 $9
