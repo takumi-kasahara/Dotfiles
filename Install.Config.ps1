@@ -158,23 +158,24 @@ Destination(($env:LOCALAPPDATA | Join-Path -ChildPath 'Packages\MozillaThunderbi
 Install()
 
 # Visual Studio Code
+[Installer]::new().
+Source(($env:USERPROFILE | Join-Path -ChildPath '.vscode'), '.vscode-insiders').
+Destination($env:USERPROFILE).
+Install()
+[Installer]::new().
+Source(($env:APPDATA | Join-Path -ChildPath 'Code'), 'Code - Insiders').
+Destination($env:APPDATA).
+Install()
 # https://code.visualstudio.com/docs/agent-customization/prompt-files#_prompt-file-locations
 [Installer]::new().
 Source('.\Code\*.json').
 Source('.\Code\snippets').
 Destination(($env:APPDATA | Join-Path -ChildPath 'Code\User')).
-Destination(($env:APPDATA | Join-Path -ChildPath 'Code - Insiders\User')).
 Install()
 # https://learn.microsoft.com/en-us/visualstudio/ide/mcp-servers?view=visualstudio
 [Installer]::new().
 Source('.\Code\mcp.json', '.mcp.json').
 Destination($env:USERPROFILE).
-Install()
-
-# Eclipsecod
-[Installer]::new().
-Source('.\Eclipse\*.json').
-Destination(($env:USERPROFILE | Join-Path -ChildPath '.theia-ide')).
 Install()
 
 # ILSpy
