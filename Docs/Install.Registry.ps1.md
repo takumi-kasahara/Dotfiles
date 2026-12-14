@@ -35,6 +35,10 @@ Also copies user international settings to the welcome screen and new user profi
 
 ## EXAMPLES
 
+### Example 1
+
+{{ Add example description here }}
+
 ## PARAMETERS
 
 ### CommonParameters

@@ -30,9 +30,7 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Generates or refreshes Markdown help files using PlatyPS (New-MarkdownCommandHelp) for all *.ps1 scripts found in the repository root and in selected skill script folders.
-Then applies Prettier formatting and markdownlint-cli2 auto-fixes to the generated Markdown files.
-The script changes its working directory to the script root before processing.
+Generates or refreshes Markdown help files using PlatyPS for all `*.ps1` scripts found in the repository root and in selected skill script folders, and for the PSScriptAnalyzer rule modules in the skill rules folders, where one Markdown file is created per exported rule.
 
 ## EXAMPLES
 
@@ -51,9 +49,8 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## NOTES
 
-Requires the platyPS (New-MarkdownCommandHelp) command to be available.
-Requires Node.js tooling for Prettier and markdownlint-cli2.
-Regenerated files are written in-place and may overwrite existing help files.
+Requires the PlatyPS command to be available.
+Requires PSScriptAnalyzer for the rule modules, because their `[OutputType]` declares PSScriptAnalyzer types.
 
 ## RELATED LINKS
 

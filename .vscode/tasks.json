@@ -30,6 +30,100 @@
       ],
       "problemMatcher": [],
       "hide": true
+    },
+    {
+      "label": "pester",
+      "problemMatcher": ["$pester"],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "dependsOn": ["pester: powershell-5", "pester: powershell-7"]
+    },
+    {
+      "label": "pester: powershell-5",
+      "type": "shell",
+      "command": "cmd.exe",
+      "args": [
+        "/D",
+        "/E:ON",
+        "/V:OFF",
+        "/S",
+        "/C",
+        "call",
+        ".apm\\skills\\powershell-5\\scripts\\Pester.cmd",
+        "-Path",
+        ".apm\\skills\\powershell-5\\scripts\\Rules"
+      ],
+      "problemMatcher": ["$pester"],
+      "hide": true
+    },
+    {
+      "label": "pester: powershell-7",
+      "type": "shell",
+      "command": "cmd.exe",
+      "args": [
+        "/D",
+        "/E:ON",
+        "/V:OFF",
+        "/S",
+        "/C",
+        "call",
+        ".apm\\skills\\powershell-7\\scripts\\Pester.cmd",
+        "-Path",
+        ".apm\\skills\\powershell-7\\scripts\\Rules"
+      ],
+      "problemMatcher": ["$pester"],
+      "hide": true
+    },
+    {
+      "label": "psscriptanalyzer",
+      "problemMatcher": [],
+      "group": {
+        "kind": "test"
+      },
+      "dependsOn": [
+        "psscriptanalyzer: powershell-5",
+        "psscriptanalyzer: powershell-7"
+      ]
+    },
+    {
+      "label": "psscriptanalyzer: powershell-5",
+      "type": "shell",
+      "command": "cmd.exe",
+      "args": [
+        "/D",
+        "/E:ON",
+        "/V:OFF",
+        "/S",
+        "/C",
+        "call",
+        ".apm\\skills\\powershell-5\\scripts\\Analyze.cmd",
+        "-Path",
+        ".apm\\skills\\powershell-5\\scripts",
+        "-Recurse"
+      ],
+      "problemMatcher": [],
+      "hide": true
+    },
+    {
+      "label": "psscriptanalyzer: powershell-7",
+      "type": "shell",
+      "command": "cmd.exe",
+      "args": [
+        "/D",
+        "/E:ON",
+        "/V:OFF",
+        "/S",
+        "/C",
+        "call",
+        ".apm\\skills\\powershell-7\\scripts\\Analyze.cmd",
+        "-Path",
+        ".apm\\skills\\powershell-7\\scripts",
+        "-Recurse"
+      ],
+      "problemMatcher": [],
+      "hide": true
     }
   ]
 }
