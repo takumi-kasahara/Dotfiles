@@ -35,6 +35,10 @@ Supports skipping identical files and creating symlinks when -SymLink is specifi
 
 ## EXAMPLES
 
+### Example 1
+
+{{ Add example description here }}
+
 ## PARAMETERS
 
 ### -Force

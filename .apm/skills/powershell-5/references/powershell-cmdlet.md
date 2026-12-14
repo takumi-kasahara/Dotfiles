@@ -82,7 +82,7 @@ Add clear, user-friendly terminating errors for invalid or unsupported parameter
 
 ## Utility Modules
 
-- [parse.ps1](../scripts/parse.ps1) parses PowerShell files.
-- [analyze.ps1](../scripts/analyze.ps1) runs PSScriptAnalyzer.
+- [Parse.ps1](../scripts/Parse.ps1) parses PowerShell files.
+- [Analyze.ps1](../scripts/Analyze.ps1) runs PSScriptAnalyzer.
 - [Invoke-ScriptAnalyzer](https://learn.microsoft.com/en-us/powershell/module/psscriptanalyzer/invoke-scriptanalyzer?view=ps-modules)
 - [Parser.ParseFile Method](https://learn.microsoft.com/en-us/dotnet/api/system.management.automation.language.parser.parsefile?view=powershellsdk-1.1.0)

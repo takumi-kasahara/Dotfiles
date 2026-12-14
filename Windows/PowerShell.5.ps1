@@ -17,6 +17,9 @@ if ((Get-Command -Name gh.exe -ErrorAction SilentlyContinue)) {
   }
 }
 function prompt {
+  [CmdletBinding()]
+  [OutputType([string])]
+  param()
   <#
   .Link
     https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_prompts?view=powershell-5.1
