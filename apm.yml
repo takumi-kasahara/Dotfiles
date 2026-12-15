@@ -16,14 +16,6 @@ dependencies:
     - github/awesome-copilot/skills/conventional-branch
     - github/awesome-copilot/skills/conventional-commit
     - github/copilot-advanced-security-plugin
-  mcp:
-    - name: textlint
-      registry: false
-      transport: stdio
-      command: npx
-      args:
-        - --yes
-        - textlint
-        - --mcp
-includes: auto
+  mcp: []
+  includes: auto
 scripts: {}

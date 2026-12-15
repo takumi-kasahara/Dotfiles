@@ -1,5 +1,5 @@
 lockfile_version: '4'
-apm_version: 0.39.4
+apm_version: 0.42.0
 manifest_targets:
   - copilot
 dependencies:
@@ -386,7 +386,7 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: awesome-copilot-agent-skills
     host: github.com
-    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
+    resolved_commit: 958c367209df27c24445c21f96f20eb83fa75c47
     version: 1.0.0
     virtual_path: instructions/agent-skills.instructions.md
     is_virtual: true
@@ -399,7 +399,7 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: awesome-copilot-agents
     host: github.com
-    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
+    resolved_commit: 958c367209df27c24445c21f96f20eb83fa75c47
     version: 1.0.0
     virtual_path: instructions/agents.instructions.md
     is_virtual: true
@@ -412,7 +412,7 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: awesome-copilot-instructions
     host: github.com
-    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
+    resolved_commit: 958c367209df27c24445c21f96f20eb83fa75c47
     version: 1.0.0
     virtual_path: instructions/instructions.instructions.md
     is_virtual: true
@@ -425,7 +425,7 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: awesome-copilot-prompt
     host: github.com
-    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
+    resolved_commit: 958c367209df27c24445c21f96f20eb83fa75c47
     version: 1.0.0
     virtual_path: instructions/prompt.instructions.md
     is_virtual: true
@@ -438,7 +438,7 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: conventional-branch
     host: github.com
-    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
+    resolved_commit: 958c367209df27c24445c21f96f20eb83fa75c47
     version: unknown
     virtual_path: skills/conventional-branch
     is_virtual: true
@@ -458,7 +458,7 @@ dependencies:
   - repo_url: github/awesome-copilot
     name: conventional-commit
     host: github.com
-    resolved_commit: 43a11657b19afaa96568f4736a14f80583b8f583
+    resolved_commit: 958c367209df27c24445c21f96f20eb83fa75c47
     version: unknown
     virtual_path: skills/conventional-commit
     is_virtual: true
@@ -528,7 +528,7 @@ deployments:
     content_hash: sha256:3e1ded8a8dd3ca6c4a2bb738af8a7363f8b5a13f017dae7db3cad56477667b93
   - kind: project-relative
     target: copilot
-    value: .agents/skills/autohotkey/scripts/run.cmd
+    value: .agents/skills/autohotkey/scripts/Run.cmd
     runtime: null
     scope: project
     owners:
@@ -537,22 +537,22 @@ deployments:
     content_hash: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
   - kind: project-relative
     target: copilot
-    value: .agents/skills/autohotkey/scripts/run.ps1
+    value: .agents/skills/autohotkey/scripts/Run.ps1
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:b6718322f8e7790e21d1e312089a4c16230f7613a24a427e1c3752237e349769
+    content_hash: sha256:72a41c9e27a37464a3dbf57ebe3f385b957b58c31a0729579e723732224cde4b
   - kind: project-relative
     target: copilot
-    value: .agents/skills/autohotkey/scripts/run.ps1.md
+    value: .agents/skills/autohotkey/scripts/Run.ps1.md
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:ac96c2b12db594d97f0d236e038e72ed0cdae71caf71f3d2d84853b9c84e125e
+    content_hash: sha256:ded93f5df42c34181a92d442271879d252de7adb1f450fae96c077436eb48064
   - kind: project-relative
     target: copilot
     value: .agents/skills/bookmarklets
@@ -1311,13 +1311,22 @@ deployments:
     content_hash: null
   - kind: project-relative
     target: copilot
+    value: .agents/skills/powershell-5/AGENTS.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:9fe42b665dc16e285cee636fc2341434b09d021ee99a5d6bd2bfe57717d88c2e
+  - kind: project-relative
+    target: copilot
     value: .agents/skills/powershell-5/SKILL.md
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:46de5d40715929c509d9a0b984d749b4a8d17327e7ff7576460c10b288451c9d
+    content_hash: sha256:91da9bd6b6ddc87eaf3e6ea84fdc0c27105788c4a54320b6c2a2d496a00594db
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-5/references/cmd.md
@@ -1335,7 +1344,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:a61d1ffcd1a56d3917d3ac2b8244b3be73a3d4ee9e1df39ad7709b4f56af9b7a
+    content_hash: sha256:2f507689304aeff27a201046802717f833210e44b16a8fa8dd7dd99e30818808
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-5/references/csharp.md
@@ -1353,7 +1362,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:91a419de880cb242504adea6899a27368ae80b1acfb5db0c3545184e3e5a193e
+    content_hash: sha256:4a75a4359e567ded6dff3e60fe187de51fc1f960bb07c3bcd66c04a1bc543f59
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-5/references/powershell-pester.md
@@ -1365,7 +1374,7 @@ deployments:
     content_hash: sha256:3647dd86257ddcb7bd5943ea8e171fca00fda209bebcc586c67de9b1d2750f81
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-5/scripts/analyze.cmd
+    value: .agents/skills/powershell-5/scripts/Analyze.cmd
     runtime: null
     scope: project
     owners:
@@ -1374,25 +1383,25 @@ deployments:
     content_hash: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-5/scripts/analyze.ps1
+    value: .agents/skills/powershell-5/scripts/Analyze.ps1
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:2d01dc229bf0fe97a3319b43f313fd71acbcc24a87626dccc1c28f4708e440ce
+    content_hash: sha256:92bbbc2392bf282508c3b8ffdfbb6fbfdcf3e947fdc48635e22ab1d1b0e8f5bb
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-5/scripts/analyze.ps1.md
+    value: .agents/skills/powershell-5/scripts/Analyze.ps1.md
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:b7f6c4b962967de892bf485ea9b791f51adc8d340ab5641e34a7bc66ce714b8d
+    content_hash: sha256:174dca21816504c233ad1e66e7c03f786bfff890682e69fee5c79abc560df5f7
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-5/scripts/parse.cmd
+    value: .agents/skills/powershell-5/scripts/Parse.cmd
     runtime: null
     scope: project
     owners:
@@ -1401,25 +1410,25 @@ deployments:
     content_hash: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-5/scripts/parse.ps1
+    value: .agents/skills/powershell-5/scripts/Parse.ps1
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:b4bb5857a893cf9ed1b7c5be0be1e5f97089dd2bfbf45a441d8c07460e33f636
+    content_hash: sha256:3d0fdd303793184e428a1296f8fae3098f3ee661492c1396b77f1b7f223fd701
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-5/scripts/parse.ps1.md
+    value: .agents/skills/powershell-5/scripts/Parse.ps1.md
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:10ae16ae6eb6d52df8e6595024a529f88aa264e278afbf690dd9c1470fbaafc9
+    content_hash: sha256:1cb1427ca098e46b9b13984e9e81e3796860d41949f4b30ff5a323fc20b7f836
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-5/scripts/pester.cmd
+    value: .agents/skills/powershell-5/scripts/Pester.cmd
     runtime: null
     scope: project
     owners:
@@ -1428,22 +1437,328 @@ deployments:
     content_hash: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-5/scripts/pester.ps1
+    value: .agents/skills/powershell-5/scripts/Pester.ps1
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:f2015c2307c5ef03b37eaaeb67de7d77e1431130043e880265d7f064ba9623ea
+    content_hash: sha256:0a196f34b663aa70b2bbc863d878e87875b877182739a5d7044be3849191d44a
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-5/scripts/pester.ps1.md
+    value: .agents/skills/powershell-5/scripts/Pester.ps1.md
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
+    content_hash: sha256:d7dc01570dea8aac6ea355e533856a87f386be136d81e48a3fe23962bf7a955d
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules.psd1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:2e5b40ef2f58b6b89dd51bea87b6da89f0d9a5fde2915928c95eab1ba384b38d
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules.psm1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:88e899561b577c676884c09a6f897e77215006fdde9a6c5c63966c64c885c7d4
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/.ConvertToAst.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:d45e49656eda090bf047a11e01970eb9d73c3a76a9631f863f3b0c6f29a7f9af
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/.InvokeCustomScriptAnalyzer.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:f8698729c60c92435e136a12ee4cd55278f8acde36742032282b0b134785c98e
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:0a699ba5e8137b04e6634523170b663dd28692719f3a29923394d627a76c779c
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:2bc3a10754b70deaf906caea1d8bc6d99cf8a30b0ca9f2e76d53fcb9714c4551
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:df0573bd898b0c8167688ee7545d68b59d52eef8018fafecda6dade0ed61900d
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidNewObject.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:2510e5ebe54f778c8c3fe78b86a5aad7945d6aff935ee23178d5946f78a7fb8a
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidNewObject.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:3ca3627a4d26084d86cbaef47688c1d5394cd563d194b1c3a62aba1e17240a49
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidNewObject.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:b736882e17d5edecc7c132a9bd46d4d4044dd3f6885882cb8ecc843e49b2db2c
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidPositionalParameters.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:d479075a15e2ab706d54d3ea07fea0e44a9cea83e436b78f773935e1f60710e9
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidPositionalParameters.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:942e13efc450a59ec4a89c9d3268a373a3464b19443344752ab2d4067de9102a
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidPositionalParameters.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:81e258bb51faa6ec6326f764a3730875dad8f933766b0ebc75b160a9ec4aeb63
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidStringConcatenation.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:07d7d9a2e4ebf7b68a37865c29b0f8270143a60448b053012ccd233f0d9b92aa
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidStringConcatenation.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:d65fcd851c0c77c7fd58fc23f7974b1f6f92c24f747d8386b479e907f8d8ebc5
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidStringConcatenation.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:f2bce5933bec04875de6103091b479f6b5b7f1bac5b28026638b18a0e1ef0d79
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:48a9ef92c6be672c2cf1f46f569f79f081990cb353d43f9cb0efcb6e6bb74205
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:741622364b7c6691d28b1af6f5f62a4f6dc45c89e82866f9cf874400bd39a442
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:940a582d54701873de79b81535236ceaf9b551cc00710ac9a2b727406f15fe7b
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:41dbd2e627236b5a886859b02a9d654f7f46cf2a64219e603a5151ee71bfa729
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:cf66ffd177266793c66adfac9f67a898d47c0def93cd4a5b93303d367b32b7f6
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:d536262d7b63745a05430d87b5329228155ff3e52605de27f0d59ff273e1384a
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-PreferOutFile.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:66431aea908c44f20e48cbb9fe6454c6722eb6a78e75b5b0b29f353c90338551
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-PreferOutFile.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:bf828a9e8946fd4dc7232412b98f1e81bdac4b13f5f8047c0ebb45864ab8cdc5
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-PreferOutFile.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:51dccc66a0bee6dc8530b9e9e4f6801bc86af249f83b7d995e0d0d4b4de9e0f0
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-RequireCmdletBinding.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:273c69e8a5b55ffdbacf521a375ff2b0d1511dc3f68d8e88e8ce1c9c928b920d
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-RequireCmdletBinding.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:55b03cb1a393058296e5b46a913aa41ae195ddf7b66d96207622f3c9534ad510
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-RequireCmdletBinding.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:dfb3da03104a7a9d2e84cf462cc8086fb938ee95616e81e7dc2d92d132b1b72a
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-RequireParameterType.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:cefd08be8443ab7be840f0fde20a45a5e556a0d13f32bba47c994bed0457804e
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-RequireParameterType.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:f15bd49f8e194cef59fa80125fb36e042ba076eba320f0afe195f76126126482
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-RequireParameterType.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:9c26085ea5036da3b7e2ca7c4459f0144721f920b0279a924993a724ffc1ea75
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-RequireSelectObjectWait.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:b2be0121405f41a24a9cfccd95bd2396c194f13f700e3e6030712a26dbec2c5e
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-RequireSelectObjectWait.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:2710575a66db090ca6acc4d31d5cc268f9342f399f982c26b38fac894e4a2bf7
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-5/scripts/Rules/Measure-RequireSelectObjectWait.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:5244776e10cc7d961767fbf915888600652a5b31ade5a30ff2edd148a2dc0719
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-7
@@ -1455,13 +1770,22 @@ deployments:
     content_hash: null
   - kind: project-relative
     target: copilot
+    value: .agents/skills/powershell-7/AGENTS.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:88c54e64ac14811c2f8e50c7fae6941e68a814ef86860d440a7f979fe2c09a72
+  - kind: project-relative
+    target: copilot
     value: .agents/skills/powershell-7/SKILL.md
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:c233fd11b7c6e6a63a0c79ac1628c8f3640df427543c05bd273af430c7d527b5
+    content_hash: sha256:590f230d504485a8d04d320c874b490ee169b22be7af4e1cf8c84f7cdc057240
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-7/references/cmd.md
@@ -1479,7 +1803,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:32750b5e72423b4473e1b92df9969da594cc18a53a865d26025f2b419e3fe56b
+    content_hash: sha256:d40b37337fa2457674193bb361c66063919dfc77918fd5d551b7947c416aec9e
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-7/references/csharp.md
@@ -1497,7 +1821,7 @@ deployments:
     owners:
       - .
     active_owner: .
-    content_hash: sha256:a9a24252ce488acbf3a43beff9728e948a2794dcf6eacab9cbbfb6760212e449
+    content_hash: sha256:4a36cda3577a4c6b95d013e0a1a5ee13a682f36cdf94d15fddd805f0ec12651b
   - kind: project-relative
     target: copilot
     value: .agents/skills/powershell-7/references/powershell-pester.md
@@ -1509,7 +1833,7 @@ deployments:
     content_hash: sha256:3647dd86257ddcb7bd5943ea8e171fca00fda209bebcc586c67de9b1d2750f81
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-7/scripts/analyze.cmd
+    value: .agents/skills/powershell-7/scripts/Analyze.cmd
     runtime: null
     scope: project
     owners:
@@ -1518,25 +1842,25 @@ deployments:
     content_hash: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-7/scripts/analyze.ps1
+    value: .agents/skills/powershell-7/scripts/Analyze.ps1
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:8c05d776ea492c4785d0de512e0b925b74c49fad9655a5f01a89e6863969a45c
+    content_hash: sha256:c3c46875f09165e1429d855f8fc2770d66afd6e2ea0094c1c60586477a05aeb1
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-7/scripts/analyze.ps1.md
+    value: .agents/skills/powershell-7/scripts/Analyze.ps1.md
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:b7f6c4b962967de892bf485ea9b791f51adc8d340ab5641e34a7bc66ce714b8d
+    content_hash: sha256:174dca21816504c233ad1e66e7c03f786bfff890682e69fee5c79abc560df5f7
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-7/scripts/parse.cmd
+    value: .agents/skills/powershell-7/scripts/Parse.cmd
     runtime: null
     scope: project
     owners:
@@ -1545,25 +1869,25 @@ deployments:
     content_hash: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-7/scripts/parse.ps1
+    value: .agents/skills/powershell-7/scripts/Parse.ps1
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:0a86598ab8027276fabd83e1b1f519c52b8ddf9365b1cf9ee9e3ad0c41a2eeef
+    content_hash: sha256:3893f7ee9d354600061916620c6caa4e2c25ccc1708634bfc09186b386bed2d4
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-7/scripts/parse.ps1.md
+    value: .agents/skills/powershell-7/scripts/Parse.ps1.md
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:6b53462b2d40708c02fc68888f9a6885a38e806a353f7f82ef3182fad65c59d2
+    content_hash: sha256:d8131064a81c3f57dc5447d8ab863a46152da413d3503b97aaccbf35a2a1b095
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-7/scripts/pester.cmd
+    value: .agents/skills/powershell-7/scripts/Pester.cmd
     runtime: null
     scope: project
     owners:
@@ -1572,22 +1896,328 @@ deployments:
     content_hash: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-7/scripts/pester.ps1
+    value: .agents/skills/powershell-7/scripts/Pester.ps1
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:a40a793852d0d7b42e8552c855ec35e8d698367c326e316317e5985a748bb287
+    content_hash: sha256:a6ea009834a741906484c53071c5976ab5a1e73f4163a7dccd091d285c92843a
   - kind: project-relative
     target: copilot
-    value: .agents/skills/powershell-7/scripts/pester.ps1.md
+    value: .agents/skills/powershell-7/scripts/Pester.ps1.md
     runtime: null
     scope: project
     owners:
       - .
     active_owner: .
-    content_hash: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
+    content_hash: sha256:d7dc01570dea8aac6ea355e533856a87f386be136d81e48a3fe23962bf7a955d
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules.psd1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:2e5b40ef2f58b6b89dd51bea87b6da89f0d9a5fde2915928c95eab1ba384b38d
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules.psm1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:88e899561b577c676884c09a6f897e77215006fdde9a6c5c63966c64c885c7d4
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/.ConvertToAst.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:d45e49656eda090bf047a11e01970eb9d73c3a76a9631f863f3b0c6f29a7f9af
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/.InvokeCustomScriptAnalyzer.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:f8698729c60c92435e136a12ee4cd55278f8acde36742032282b0b134785c98e
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:0a699ba5e8137b04e6634523170b663dd28692719f3a29923394d627a76c779c
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:f1093f3a99a6ce20c41d102cd820e3132ff9cc932df9e3896af9f3bcecdebcf1
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:819c46f37b0938f15559ac9abc3947aa3db986c2a0a650048d8bbc660424ce9f
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidNewObject.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:2510e5ebe54f778c8c3fe78b86a5aad7945d6aff935ee23178d5946f78a7fb8a
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidNewObject.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:a4eaeacddeb4f70f9696b890640c69777a13336e022672226016a69cd52351a7
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidNewObject.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:0efb38ac1a15fcd4d973f69bda3fe297c45271cad52a54a8ffe295aeb4bc8ba7
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidPositionalParameters.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:d479075a15e2ab706d54d3ea07fea0e44a9cea83e436b78f773935e1f60710e9
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidPositionalParameters.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:fe775003767bf8bdc9a19f1a5802b0c1178ce920f8772ee09970e7eb1fdd4b4a
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidPositionalParameters.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:f4487007684ba8f4ae3f51b48bba960e24ac325fd96b742b2b6983bca7ef1440
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidStringConcatenation.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:07d7d9a2e4ebf7b68a37865c29b0f8270143a60448b053012ccd233f0d9b92aa
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidStringConcatenation.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:d2f3dc8b1eebe0216bee5b7cace7b698d2f53560e341ff617969d1fb96b03e29
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidStringConcatenation.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:d39049d77d8557a20c407fa889b25ea83db83e2ba6d16408516bdc243ae9f968
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:48a9ef92c6be672c2cf1f46f569f79f081990cb353d43f9cb0efcb6e6bb74205
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:1225266caf47c8118b3b75eb68ca709fe1ac157313620c4f3959f60d6bfd9e46
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:6b80f2bc65407062387af7c4298240d0b7042091acc4850f04c6224400979dc5
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:41dbd2e627236b5a886859b02a9d654f7f46cf2a64219e603a5151ee71bfa729
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:2ecad1a3654c05f2864d81f60bc8499b3bbfb807adc866733af6a7c1e764c214
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:4bfedf86540d93d01d8f6387e3f4f91f060bd01edeb640d08dfc1adf670ff301
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-PreferOutFile.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:a9ae2653c55ca37a59f25b625fee3849bd43af0c129fa7fd4796d1ad85ea0ef9
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-PreferOutFile.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:54b72e306bf3fb53adf554f3cff88a44315c9178dc9e777afd214bde1663e8ce
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-PreferOutFile.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:4e83af0bf8d279dcadd441240b3a61f7c99f72c8c69dcf9ce9cfc503acd8443b
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-RequireCmdletBinding.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:d521a500d778184ceb0e578d83d8f4a491bf7f706aa9b24379c3b9b9d46f9161
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-RequireCmdletBinding.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:4253fe1e0990311190c7b27fdfaa70fe9acd1a41e4b5eda63f3ee7f60b46425d
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-RequireCmdletBinding.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:0e511ec256b0b4fa115d587e2a570e83f20d3f519271b2de855bc3d21dc6a44f
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-RequireParameterType.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:cefd08be8443ab7be840f0fde20a45a5e556a0d13f32bba47c994bed0457804e
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-RequireParameterType.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:9f2e454bde2822891b823c1573bf2828675184567e35cad600cbd9504e37a647
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-RequireParameterType.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:3767c7ce0597a0712a0ecbca58686a7353d4441e69f7395201b23b7bef5df60c
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-RequireSelectObjectWait.Tests.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:b2be0121405f41a24a9cfccd95bd2396c194f13f700e3e6030712a26dbec2c5e
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-RequireSelectObjectWait.md
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:86869ac1eb748d35f0cfeac939bbe2309b7f18013e8a73e239970da56053f3b4
+  - kind: project-relative
+    target: copilot
+    value: .agents/skills/powershell-7/scripts/Rules/Measure-RequireSelectObjectWait.ps1
+    runtime: null
+    scope: project
+    owners:
+      - .
+    active_owner: .
+    content_hash: sha256:2ea3723f357c8736afc5c52779ee8754b96df5ee09303b89b13afae8bfa13fc8
   - kind: project-relative
     target: copilot
     value: .agents/skills/pptx
@@ -3010,18 +3640,8 @@ deployments:
       - .
     active_owner: .
     content_hash: sha256:0bac3fbf3d347402b844c037a268f26faec2738fbc41d49cd7d50c251e96b6d5
-  - kind: uri
-    target: mcp
-    value: textlint
-    runtime: copilot
-    scope: project
-    owners:
-      - .
-    active_owner: .
-    content_hash: sha256:2175d4d89e3e8b58fc215cc9d537418084739dff1f019b53e97c150b95056cf5
 mcp_servers:
   - github-ghas-tools
-  - textlint
 mcp_configs:
   github-ghas-tools:
     name: github-ghas-tools
@@ -3031,27 +3651,17 @@ mcp_configs:
       X-MCP-Toolsets: code_security,secret_protection,security_advisories,dependabot
       X-MCP-Tools: run_secret_scanning
     url: https://api.githubcopilot.com/mcp/
-  textlint:
-    name: textlint
-    transport: stdio
-    args:
-      - --yes
-      - textlint
-      - --mcp
-    registry: false
-    command: npx
 mcp_target_servers:
   copilot:
     - github-ghas-tools
-    - textlint
 mcp_config_provenance:
   github-ghas-tools: github/advanced-security
 local_deployed_files:
   - .agents/skills/autohotkey
   - .agents/skills/autohotkey/SKILL.md
-  - .agents/skills/autohotkey/scripts/run.cmd
-  - .agents/skills/autohotkey/scripts/run.ps1
-  - .agents/skills/autohotkey/scripts/run.ps1.md
+  - .agents/skills/autohotkey/scripts/Run.cmd
+  - .agents/skills/autohotkey/scripts/Run.ps1
+  - .agents/skills/autohotkey/scripts/Run.ps1.md
   - .agents/skills/bookmarklets
   - .agents/skills/bookmarklets/SKILL.md
   - .agents/skills/code-reviewer
@@ -3065,37 +3675,107 @@ local_deployed_files:
   - .agents/skills/plantuml/scripts/plantuml.py
   - .agents/skills/plantuml/tests/test_encoding.py
   - .agents/skills/powershell-5
+  - .agents/skills/powershell-5/AGENTS.md
   - .agents/skills/powershell-5/SKILL.md
   - .agents/skills/powershell-5/references/cmd.md
   - .agents/skills/powershell-5/references/comment-based-help.md
   - .agents/skills/powershell-5/references/csharp.md
   - .agents/skills/powershell-5/references/powershell-cmdlet.md
   - .agents/skills/powershell-5/references/powershell-pester.md
-  - .agents/skills/powershell-5/scripts/analyze.cmd
-  - .agents/skills/powershell-5/scripts/analyze.ps1
-  - .agents/skills/powershell-5/scripts/analyze.ps1.md
-  - .agents/skills/powershell-5/scripts/parse.cmd
-  - .agents/skills/powershell-5/scripts/parse.ps1
-  - .agents/skills/powershell-5/scripts/parse.ps1.md
-  - .agents/skills/powershell-5/scripts/pester.cmd
-  - .agents/skills/powershell-5/scripts/pester.ps1
-  - .agents/skills/powershell-5/scripts/pester.ps1.md
+  - .agents/skills/powershell-5/scripts/Analyze.cmd
+  - .agents/skills/powershell-5/scripts/Analyze.ps1
+  - .agents/skills/powershell-5/scripts/Analyze.ps1.md
+  - .agents/skills/powershell-5/scripts/Parse.cmd
+  - .agents/skills/powershell-5/scripts/Parse.ps1
+  - .agents/skills/powershell-5/scripts/Parse.ps1.md
+  - .agents/skills/powershell-5/scripts/Pester.cmd
+  - .agents/skills/powershell-5/scripts/Pester.ps1
+  - .agents/skills/powershell-5/scripts/Pester.ps1.md
+  - .agents/skills/powershell-5/scripts/Rules.psd1
+  - .agents/skills/powershell-5/scripts/Rules.psm1
+  - .agents/skills/powershell-5/scripts/Rules/.ConvertToAst.ps1
+  - .agents/skills/powershell-5/scripts/Rules/.InvokeCustomScriptAnalyzer.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.Tests.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.md
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidNewObject.Tests.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidNewObject.md
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidNewObject.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidPositionalParameters.Tests.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidPositionalParameters.md
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidPositionalParameters.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidStringConcatenation.Tests.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidStringConcatenation.md
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidStringConcatenation.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.Tests.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.md
+  - .agents/skills/powershell-5/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.Tests.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.md
+  - .agents/skills/powershell-5/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-PreferOutFile.Tests.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-PreferOutFile.md
+  - .agents/skills/powershell-5/scripts/Rules/Measure-PreferOutFile.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-RequireCmdletBinding.Tests.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-RequireCmdletBinding.md
+  - .agents/skills/powershell-5/scripts/Rules/Measure-RequireCmdletBinding.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-RequireParameterType.Tests.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-RequireParameterType.md
+  - .agents/skills/powershell-5/scripts/Rules/Measure-RequireParameterType.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-RequireSelectObjectWait.Tests.ps1
+  - .agents/skills/powershell-5/scripts/Rules/Measure-RequireSelectObjectWait.md
+  - .agents/skills/powershell-5/scripts/Rules/Measure-RequireSelectObjectWait.ps1
   - .agents/skills/powershell-7
+  - .agents/skills/powershell-7/AGENTS.md
   - .agents/skills/powershell-7/SKILL.md
   - .agents/skills/powershell-7/references/cmd.md
   - .agents/skills/powershell-7/references/comment-based-help.md
   - .agents/skills/powershell-7/references/csharp.md
   - .agents/skills/powershell-7/references/powershell-cmdlet.md
   - .agents/skills/powershell-7/references/powershell-pester.md
-  - .agents/skills/powershell-7/scripts/analyze.cmd
-  - .agents/skills/powershell-7/scripts/analyze.ps1
-  - .agents/skills/powershell-7/scripts/analyze.ps1.md
-  - .agents/skills/powershell-7/scripts/parse.cmd
-  - .agents/skills/powershell-7/scripts/parse.ps1
-  - .agents/skills/powershell-7/scripts/parse.ps1.md
-  - .agents/skills/powershell-7/scripts/pester.cmd
-  - .agents/skills/powershell-7/scripts/pester.ps1
-  - .agents/skills/powershell-7/scripts/pester.ps1.md
+  - .agents/skills/powershell-7/scripts/Analyze.cmd
+  - .agents/skills/powershell-7/scripts/Analyze.ps1
+  - .agents/skills/powershell-7/scripts/Analyze.ps1.md
+  - .agents/skills/powershell-7/scripts/Parse.cmd
+  - .agents/skills/powershell-7/scripts/Parse.ps1
+  - .agents/skills/powershell-7/scripts/Parse.ps1.md
+  - .agents/skills/powershell-7/scripts/Pester.cmd
+  - .agents/skills/powershell-7/scripts/Pester.ps1
+  - .agents/skills/powershell-7/scripts/Pester.ps1.md
+  - .agents/skills/powershell-7/scripts/Rules.psd1
+  - .agents/skills/powershell-7/scripts/Rules.psm1
+  - .agents/skills/powershell-7/scripts/Rules/.ConvertToAst.ps1
+  - .agents/skills/powershell-7/scripts/Rules/.InvokeCustomScriptAnalyzer.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.Tests.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.md
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidNewObject.Tests.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidNewObject.md
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidNewObject.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidPositionalParameters.Tests.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidPositionalParameters.md
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidPositionalParameters.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidStringConcatenation.Tests.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidStringConcatenation.md
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidStringConcatenation.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.Tests.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.md
+  - .agents/skills/powershell-7/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.Tests.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.md
+  - .agents/skills/powershell-7/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-PreferOutFile.Tests.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-PreferOutFile.md
+  - .agents/skills/powershell-7/scripts/Rules/Measure-PreferOutFile.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-RequireCmdletBinding.Tests.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-RequireCmdletBinding.md
+  - .agents/skills/powershell-7/scripts/Rules/Measure-RequireCmdletBinding.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-RequireParameterType.Tests.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-RequireParameterType.md
+  - .agents/skills/powershell-7/scripts/Rules/Measure-RequireParameterType.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-RequireSelectObjectWait.Tests.ps1
+  - .agents/skills/powershell-7/scripts/Rules/Measure-RequireSelectObjectWait.md
+  - .agents/skills/powershell-7/scripts/Rules/Measure-RequireSelectObjectWait.ps1
   - .agents/skills/pull-request-assistant
   - .agents/skills/pull-request-assistant/SKILL.md
   - .agents/skills/rubberduck-vba
@@ -3135,9 +3815,9 @@ local_deployed_files:
   - .github/agents/test-retrofit.agent.md
 local_deployed_file_hashes:
   .agents/skills/autohotkey/SKILL.md: sha256:3e1ded8a8dd3ca6c4a2bb738af8a7363f8b5a13f017dae7db3cad56477667b93
-  .agents/skills/autohotkey/scripts/run.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
-  .agents/skills/autohotkey/scripts/run.ps1: sha256:b6718322f8e7790e21d1e312089a4c16230f7613a24a427e1c3752237e349769
-  .agents/skills/autohotkey/scripts/run.ps1.md: sha256:ac96c2b12db594d97f0d236e038e72ed0cdae71caf71f3d2d84853b9c84e125e
+  .agents/skills/autohotkey/scripts/Run.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
+  .agents/skills/autohotkey/scripts/Run.ps1: sha256:72a41c9e27a37464a3dbf57ebe3f385b957b58c31a0729579e723732224cde4b
+  .agents/skills/autohotkey/scripts/Run.ps1.md: sha256:ded93f5df42c34181a92d442271879d252de7adb1f450fae96c077436eb48064
   .agents/skills/bookmarklets/SKILL.md: sha256:191421fc862329469ef3d19c676a188c61f0c71b8aa9bc5948b3be0a57f06f27
   .agents/skills/code-reviewer/SKILL.md: sha256:8ae62ec4a6f8e214e8db31a53b385a6103364d361cdad7f5f3adc095a2e409f6
   .agents/skills/office-scripts/SKILL.md: sha256:92c90727ea60de0ad8c7a7c22e44704ce3c9f6532476ad9d4cddae6cd7d8041a
@@ -3146,36 +3826,106 @@ local_deployed_file_hashes:
   .agents/skills/plantuml/SKILL.md: sha256:60bb74096f56bfce23ff9b3f61eccfa2d17d72183178430efdde9e36e0711fe8
   .agents/skills/plantuml/scripts/plantuml.py: sha256:8f6c88a42b3c8effe0adca00712f2f64dd5e9d6dc43b61b87da0eebd6847f36c
   .agents/skills/plantuml/tests/test_encoding.py: sha256:fa103b5280920465254f212aa4c6994048827535f2f7cefda775bd6f382b02aa
-  .agents/skills/powershell-5/SKILL.md: sha256:46de5d40715929c509d9a0b984d749b4a8d17327e7ff7576460c10b288451c9d
+  .agents/skills/powershell-5/AGENTS.md: sha256:9fe42b665dc16e285cee636fc2341434b09d021ee99a5d6bd2bfe57717d88c2e
+  .agents/skills/powershell-5/SKILL.md: sha256:91da9bd6b6ddc87eaf3e6ea84fdc0c27105788c4a54320b6c2a2d496a00594db
   .agents/skills/powershell-5/references/cmd.md: sha256:9f0083c72307dbf31bd8159100e7c2888d2a6095701c7ff0fb9f90b1f1c7cc83
-  .agents/skills/powershell-5/references/comment-based-help.md: sha256:a61d1ffcd1a56d3917d3ac2b8244b3be73a3d4ee9e1df39ad7709b4f56af9b7a
+  .agents/skills/powershell-5/references/comment-based-help.md: sha256:2f507689304aeff27a201046802717f833210e44b16a8fa8dd7dd99e30818808
   .agents/skills/powershell-5/references/csharp.md: sha256:645f4995bf67b0258f45d1fca7e344627fa4e70163bc2e0108b8c65eff2e24aa
-  .agents/skills/powershell-5/references/powershell-cmdlet.md: sha256:91a419de880cb242504adea6899a27368ae80b1acfb5db0c3545184e3e5a193e
+  .agents/skills/powershell-5/references/powershell-cmdlet.md: sha256:4a75a4359e567ded6dff3e60fe187de51fc1f960bb07c3bcd66c04a1bc543f59
   .agents/skills/powershell-5/references/powershell-pester.md: sha256:3647dd86257ddcb7bd5943ea8e171fca00fda209bebcc586c67de9b1d2750f81
-  .agents/skills/powershell-5/scripts/analyze.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
-  .agents/skills/powershell-5/scripts/analyze.ps1: sha256:2d01dc229bf0fe97a3319b43f313fd71acbcc24a87626dccc1c28f4708e440ce
-  .agents/skills/powershell-5/scripts/analyze.ps1.md: sha256:b7f6c4b962967de892bf485ea9b791f51adc8d340ab5641e34a7bc66ce714b8d
-  .agents/skills/powershell-5/scripts/parse.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
-  .agents/skills/powershell-5/scripts/parse.ps1: sha256:b4bb5857a893cf9ed1b7c5be0be1e5f97089dd2bfbf45a441d8c07460e33f636
-  .agents/skills/powershell-5/scripts/parse.ps1.md: sha256:10ae16ae6eb6d52df8e6595024a529f88aa264e278afbf690dd9c1470fbaafc9
-  .agents/skills/powershell-5/scripts/pester.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
-  .agents/skills/powershell-5/scripts/pester.ps1: sha256:f2015c2307c5ef03b37eaaeb67de7d77e1431130043e880265d7f064ba9623ea
-  .agents/skills/powershell-5/scripts/pester.ps1.md: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
-  .agents/skills/powershell-7/SKILL.md: sha256:c233fd11b7c6e6a63a0c79ac1628c8f3640df427543c05bd273af430c7d527b5
+  .agents/skills/powershell-5/scripts/Analyze.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
+  .agents/skills/powershell-5/scripts/Analyze.ps1: sha256:92bbbc2392bf282508c3b8ffdfbb6fbfdcf3e947fdc48635e22ab1d1b0e8f5bb
+  .agents/skills/powershell-5/scripts/Analyze.ps1.md: sha256:174dca21816504c233ad1e66e7c03f786bfff890682e69fee5c79abc560df5f7
+  .agents/skills/powershell-5/scripts/Parse.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
+  .agents/skills/powershell-5/scripts/Parse.ps1: sha256:3d0fdd303793184e428a1296f8fae3098f3ee661492c1396b77f1b7f223fd701
+  .agents/skills/powershell-5/scripts/Parse.ps1.md: sha256:1cb1427ca098e46b9b13984e9e81e3796860d41949f4b30ff5a323fc20b7f836
+  .agents/skills/powershell-5/scripts/Pester.cmd: sha256:d8298130f9ee65f8df019efa2691fe9de1b4f4305ace55fe9430a52d408fa110
+  .agents/skills/powershell-5/scripts/Pester.ps1: sha256:0a196f34b663aa70b2bbc863d878e87875b877182739a5d7044be3849191d44a
+  .agents/skills/powershell-5/scripts/Pester.ps1.md: sha256:d7dc01570dea8aac6ea355e533856a87f386be136d81e48a3fe23962bf7a955d
+  .agents/skills/powershell-5/scripts/Rules.psd1: sha256:2e5b40ef2f58b6b89dd51bea87b6da89f0d9a5fde2915928c95eab1ba384b38d
+  .agents/skills/powershell-5/scripts/Rules.psm1: sha256:88e899561b577c676884c09a6f897e77215006fdde9a6c5c63966c64c885c7d4
+  .agents/skills/powershell-5/scripts/Rules/.ConvertToAst.ps1: sha256:d45e49656eda090bf047a11e01970eb9d73c3a76a9631f863f3b0c6f29a7f9af
+  .agents/skills/powershell-5/scripts/Rules/.InvokeCustomScriptAnalyzer.ps1: sha256:f8698729c60c92435e136a12ee4cd55278f8acde36742032282b0b134785c98e
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.Tests.ps1: sha256:0a699ba5e8137b04e6634523170b663dd28692719f3a29923394d627a76c779c
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.md: sha256:2bc3a10754b70deaf906caea1d8bc6d99cf8a30b0ca9f2e76d53fcb9714c4551
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.ps1: sha256:df0573bd898b0c8167688ee7545d68b59d52eef8018fafecda6dade0ed61900d
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidNewObject.Tests.ps1: sha256:2510e5ebe54f778c8c3fe78b86a5aad7945d6aff935ee23178d5946f78a7fb8a
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidNewObject.md: sha256:3ca3627a4d26084d86cbaef47688c1d5394cd563d194b1c3a62aba1e17240a49
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidNewObject.ps1: sha256:b736882e17d5edecc7c132a9bd46d4d4044dd3f6885882cb8ecc843e49b2db2c
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidPositionalParameters.Tests.ps1: sha256:d479075a15e2ab706d54d3ea07fea0e44a9cea83e436b78f773935e1f60710e9
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidPositionalParameters.md: sha256:942e13efc450a59ec4a89c9d3268a373a3464b19443344752ab2d4067de9102a
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidPositionalParameters.ps1: sha256:81e258bb51faa6ec6326f764a3730875dad8f933766b0ebc75b160a9ec4aeb63
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidStringConcatenation.Tests.ps1: sha256:07d7d9a2e4ebf7b68a37865c29b0f8270143a60448b053012ccd233f0d9b92aa
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidStringConcatenation.md: sha256:d65fcd851c0c77c7fd58fc23f7974b1f6f92c24f747d8386b479e907f8d8ebc5
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidStringConcatenation.ps1: sha256:f2bce5933bec04875de6103091b479f6b5b7f1bac5b28026638b18a0e1ef0d79
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.Tests.ps1: sha256:48a9ef92c6be672c2cf1f46f569f79f081990cb353d43f9cb0efcb6e6bb74205
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.md: sha256:741622364b7c6691d28b1af6f5f62a4f6dc45c89e82866f9cf874400bd39a442
+  .agents/skills/powershell-5/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.ps1: sha256:940a582d54701873de79b81535236ceaf9b551cc00710ac9a2b727406f15fe7b
+  .agents/skills/powershell-5/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.Tests.ps1: sha256:41dbd2e627236b5a886859b02a9d654f7f46cf2a64219e603a5151ee71bfa729
+  .agents/skills/powershell-5/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.md: sha256:cf66ffd177266793c66adfac9f67a898d47c0def93cd4a5b93303d367b32b7f6
+  .agents/skills/powershell-5/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.ps1: sha256:d536262d7b63745a05430d87b5329228155ff3e52605de27f0d59ff273e1384a
+  .agents/skills/powershell-5/scripts/Rules/Measure-PreferOutFile.Tests.ps1: sha256:66431aea908c44f20e48cbb9fe6454c6722eb6a78e75b5b0b29f353c90338551
+  .agents/skills/powershell-5/scripts/Rules/Measure-PreferOutFile.md: sha256:bf828a9e8946fd4dc7232412b98f1e81bdac4b13f5f8047c0ebb45864ab8cdc5
+  .agents/skills/powershell-5/scripts/Rules/Measure-PreferOutFile.ps1: sha256:51dccc66a0bee6dc8530b9e9e4f6801bc86af249f83b7d995e0d0d4b4de9e0f0
+  .agents/skills/powershell-5/scripts/Rules/Measure-RequireCmdletBinding.Tests.ps1: sha256:273c69e8a5b55ffdbacf521a375ff2b0d1511dc3f68d8e88e8ce1c9c928b920d
+  .agents/skills/powershell-5/scripts/Rules/Measure-RequireCmdletBinding.md: sha256:55b03cb1a393058296e5b46a913aa41ae195ddf7b66d96207622f3c9534ad510
+  .agents/skills/powershell-5/scripts/Rules/Measure-RequireCmdletBinding.ps1: sha256:dfb3da03104a7a9d2e84cf462cc8086fb938ee95616e81e7dc2d92d132b1b72a
+  .agents/skills/powershell-5/scripts/Rules/Measure-RequireParameterType.Tests.ps1: sha256:cefd08be8443ab7be840f0fde20a45a5e556a0d13f32bba47c994bed0457804e
+  .agents/skills/powershell-5/scripts/Rules/Measure-RequireParameterType.md: sha256:f15bd49f8e194cef59fa80125fb36e042ba076eba320f0afe195f76126126482
+  .agents/skills/powershell-5/scripts/Rules/Measure-RequireParameterType.ps1: sha256:9c26085ea5036da3b7e2ca7c4459f0144721f920b0279a924993a724ffc1ea75
+  .agents/skills/powershell-5/scripts/Rules/Measure-RequireSelectObjectWait.Tests.ps1: sha256:b2be0121405f41a24a9cfccd95bd2396c194f13f700e3e6030712a26dbec2c5e
+  .agents/skills/powershell-5/scripts/Rules/Measure-RequireSelectObjectWait.md: sha256:2710575a66db090ca6acc4d31d5cc268f9342f399f982c26b38fac894e4a2bf7
+  .agents/skills/powershell-5/scripts/Rules/Measure-RequireSelectObjectWait.ps1: sha256:5244776e10cc7d961767fbf915888600652a5b31ade5a30ff2edd148a2dc0719
+  .agents/skills/powershell-7/AGENTS.md: sha256:88c54e64ac14811c2f8e50c7fae6941e68a814ef86860d440a7f979fe2c09a72
+  .agents/skills/powershell-7/SKILL.md: sha256:590f230d504485a8d04d320c874b490ee169b22be7af4e1cf8c84f7cdc057240
   .agents/skills/powershell-7/references/cmd.md: sha256:739daef87823b801362d8489939a5a62a21e25f9e13513a5534d59dc23b2e196
-  .agents/skills/powershell-7/references/comment-based-help.md: sha256:32750b5e72423b4473e1b92df9969da594cc18a53a865d26025f2b419e3fe56b
+  .agents/skills/powershell-7/references/comment-based-help.md: sha256:d40b37337fa2457674193bb361c66063919dfc77918fd5d551b7947c416aec9e
   .agents/skills/powershell-7/references/csharp.md: sha256:98e745b6501c8855e58a8389de57e1f9d5b39c284947ad454d1a941531e3767b
-  .agents/skills/powershell-7/references/powershell-cmdlet.md: sha256:a9a24252ce488acbf3a43beff9728e948a2794dcf6eacab9cbbfb6760212e449
+  .agents/skills/powershell-7/references/powershell-cmdlet.md: sha256:4a36cda3577a4c6b95d013e0a1a5ee13a682f36cdf94d15fddd805f0ec12651b
   .agents/skills/powershell-7/references/powershell-pester.md: sha256:3647dd86257ddcb7bd5943ea8e171fca00fda209bebcc586c67de9b1d2750f81
-  .agents/skills/powershell-7/scripts/analyze.cmd: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
-  .agents/skills/powershell-7/scripts/analyze.ps1: sha256:8c05d776ea492c4785d0de512e0b925b74c49fad9655a5f01a89e6863969a45c
-  .agents/skills/powershell-7/scripts/analyze.ps1.md: sha256:b7f6c4b962967de892bf485ea9b791f51adc8d340ab5641e34a7bc66ce714b8d
-  .agents/skills/powershell-7/scripts/parse.cmd: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
-  .agents/skills/powershell-7/scripts/parse.ps1: sha256:0a86598ab8027276fabd83e1b1f519c52b8ddf9365b1cf9ee9e3ad0c41a2eeef
-  .agents/skills/powershell-7/scripts/parse.ps1.md: sha256:6b53462b2d40708c02fc68888f9a6885a38e806a353f7f82ef3182fad65c59d2
-  .agents/skills/powershell-7/scripts/pester.cmd: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
-  .agents/skills/powershell-7/scripts/pester.ps1: sha256:a40a793852d0d7b42e8552c855ec35e8d698367c326e316317e5985a748bb287
-  .agents/skills/powershell-7/scripts/pester.ps1.md: sha256:841a27ed362767c5e2f0326351d1d097a50a5aa42a83032a3408f27b65167b68
+  .agents/skills/powershell-7/scripts/Analyze.cmd: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
+  .agents/skills/powershell-7/scripts/Analyze.ps1: sha256:c3c46875f09165e1429d855f8fc2770d66afd6e2ea0094c1c60586477a05aeb1
+  .agents/skills/powershell-7/scripts/Analyze.ps1.md: sha256:174dca21816504c233ad1e66e7c03f786bfff890682e69fee5c79abc560df5f7
+  .agents/skills/powershell-7/scripts/Parse.cmd: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
+  .agents/skills/powershell-7/scripts/Parse.ps1: sha256:3893f7ee9d354600061916620c6caa4e2c25ccc1708634bfc09186b386bed2d4
+  .agents/skills/powershell-7/scripts/Parse.ps1.md: sha256:d8131064a81c3f57dc5447d8ab863a46152da413d3503b97aaccbf35a2a1b095
+  .agents/skills/powershell-7/scripts/Pester.cmd: sha256:2d1b83bdaf8f2e3f20c4acd2e01c320c62112b92fe1a9bfc5fdf0152292d7c5d
+  .agents/skills/powershell-7/scripts/Pester.ps1: sha256:a6ea009834a741906484c53071c5976ab5a1e73f4163a7dccd091d285c92843a
+  .agents/skills/powershell-7/scripts/Pester.ps1.md: sha256:d7dc01570dea8aac6ea355e533856a87f386be136d81e48a3fe23962bf7a955d
+  .agents/skills/powershell-7/scripts/Rules.psd1: sha256:2e5b40ef2f58b6b89dd51bea87b6da89f0d9a5fde2915928c95eab1ba384b38d
+  .agents/skills/powershell-7/scripts/Rules.psm1: sha256:88e899561b577c676884c09a6f897e77215006fdde9a6c5c63966c64c885c7d4
+  .agents/skills/powershell-7/scripts/Rules/.ConvertToAst.ps1: sha256:d45e49656eda090bf047a11e01970eb9d73c3a76a9631f863f3b0c6f29a7f9af
+  .agents/skills/powershell-7/scripts/Rules/.InvokeCustomScriptAnalyzer.ps1: sha256:f8698729c60c92435e136a12ee4cd55278f8acde36742032282b0b134785c98e
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.Tests.ps1: sha256:0a699ba5e8137b04e6634523170b663dd28692719f3a29923394d627a76c779c
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.md: sha256:f1093f3a99a6ce20c41d102cd820e3132ff9cc932df9e3896af9f3bcecdebcf1
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidJoinPathWithoutPipeline.ps1: sha256:819c46f37b0938f15559ac9abc3947aa3db986c2a0a650048d8bbc660424ce9f
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidNewObject.Tests.ps1: sha256:2510e5ebe54f778c8c3fe78b86a5aad7945d6aff935ee23178d5946f78a7fb8a
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidNewObject.md: sha256:a4eaeacddeb4f70f9696b890640c69777a13336e022672226016a69cd52351a7
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidNewObject.ps1: sha256:0efb38ac1a15fcd4d973f69bda3fe297c45271cad52a54a8ffe295aeb4bc8ba7
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidPositionalParameters.Tests.ps1: sha256:d479075a15e2ab706d54d3ea07fea0e44a9cea83e436b78f773935e1f60710e9
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidPositionalParameters.md: sha256:fe775003767bf8bdc9a19f1a5802b0c1178ce920f8772ee09970e7eb1fdd4b4a
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidPositionalParameters.ps1: sha256:f4487007684ba8f4ae3f51b48bba960e24ac325fd96b742b2b6983bca7ef1440
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidStringConcatenation.Tests.ps1: sha256:07d7d9a2e4ebf7b68a37865c29b0f8270143a60448b053012ccd233f0d9b92aa
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidStringConcatenation.md: sha256:d2f3dc8b1eebe0216bee5b7cace7b698d2f53560e341ff617969d1fb96b03e29
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidStringConcatenation.ps1: sha256:d39049d77d8557a20c407fa889b25ea83db83e2ba6d16408516bdc243ae9f968
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.Tests.ps1: sha256:48a9ef92c6be672c2cf1f46f569f79f081990cb353d43f9cb0efcb6e6bb74205
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.md: sha256:1225266caf47c8118b3b75eb68ca709fe1ac157313620c4f3959f60d6bfd9e46
+  .agents/skills/powershell-7/scripts/Rules/Measure-AvoidUnescapedWildcardPipelineInput.ps1: sha256:6b80f2bc65407062387af7c4298240d0b7042091acc4850f04c6224400979dc5
+  .agents/skills/powershell-7/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.Tests.ps1: sha256:41dbd2e627236b5a886859b02a9d654f7f46cf2a64219e603a5151ee71bfa729
+  .agents/skills/powershell-7/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.md: sha256:2ecad1a3654c05f2864d81f60bc8499b3bbfb807adc866733af6a7c1e764c214
+  .agents/skills/powershell-7/scripts/Rules/Measure-PreferGetUnresolvedProviderPathFromPSPath.ps1: sha256:4bfedf86540d93d01d8f6387e3f4f91f060bd01edeb640d08dfc1adf670ff301
+  .agents/skills/powershell-7/scripts/Rules/Measure-PreferOutFile.Tests.ps1: sha256:a9ae2653c55ca37a59f25b625fee3849bd43af0c129fa7fd4796d1ad85ea0ef9
+  .agents/skills/powershell-7/scripts/Rules/Measure-PreferOutFile.md: sha256:54b72e306bf3fb53adf554f3cff88a44315c9178dc9e777afd214bde1663e8ce
+  .agents/skills/powershell-7/scripts/Rules/Measure-PreferOutFile.ps1: sha256:4e83af0bf8d279dcadd441240b3a61f7c99f72c8c69dcf9ce9cfc503acd8443b
+  .agents/skills/powershell-7/scripts/Rules/Measure-RequireCmdletBinding.Tests.ps1: sha256:d521a500d778184ceb0e578d83d8f4a491bf7f706aa9b24379c3b9b9d46f9161
+  .agents/skills/powershell-7/scripts/Rules/Measure-RequireCmdletBinding.md: sha256:4253fe1e0990311190c7b27fdfaa70fe9acd1a41e4b5eda63f3ee7f60b46425d
+  .agents/skills/powershell-7/scripts/Rules/Measure-RequireCmdletBinding.ps1: sha256:0e511ec256b0b4fa115d587e2a570e83f20d3f519271b2de855bc3d21dc6a44f
+  .agents/skills/powershell-7/scripts/Rules/Measure-RequireParameterType.Tests.ps1: sha256:cefd08be8443ab7be840f0fde20a45a5e556a0d13f32bba47c994bed0457804e
+  .agents/skills/powershell-7/scripts/Rules/Measure-RequireParameterType.md: sha256:9f2e454bde2822891b823c1573bf2828675184567e35cad600cbd9504e37a647
+  .agents/skills/powershell-7/scripts/Rules/Measure-RequireParameterType.ps1: sha256:3767c7ce0597a0712a0ecbca58686a7353d4441e69f7395201b23b7bef5df60c
+  .agents/skills/powershell-7/scripts/Rules/Measure-RequireSelectObjectWait.Tests.ps1: sha256:b2be0121405f41a24a9cfccd95bd2396c194f13f700e3e6030712a26dbec2c5e
+  .agents/skills/powershell-7/scripts/Rules/Measure-RequireSelectObjectWait.md: sha256:86869ac1eb748d35f0cfeac939bbe2309b7f18013e8a73e239970da56053f3b4
+  .agents/skills/powershell-7/scripts/Rules/Measure-RequireSelectObjectWait.ps1: sha256:2ea3723f357c8736afc5c52779ee8754b96df5ee09303b89b13afae8bfa13fc8
   .agents/skills/pull-request-assistant/SKILL.md: sha256:3191646ca28470a3a097eb0a8798a2c2391c2c62ec2b8611de4957552b86a2da
   .agents/skills/rubberduck-vba/SKILL.md: sha256:cd9b5083c2c66846a1a9cd1083e80632d8b26e8af9d8461ee5624bde5d838e99
   .agents/skills/rubberduck-vba/assets/TestModule.bas: sha256:fe1ce4894d5cb7e46f07cda2e2ddb3d8ffc4a7819806fc460491539a5ee8d087
