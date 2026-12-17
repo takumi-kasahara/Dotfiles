@@ -1,4 +1,6 @@
-﻿<#
+﻿#Requires -RunAsAdministrator
+using namespace System.IO
+<#
 .SYNOPSIS
   Installs personal configuration files and application settings.
 
@@ -10,8 +12,6 @@
   Some destinations require the target application to be installed first.
   Creating symbolic links may require elevated privileges or Developer Mode.
 #>
-using namespace System.IO
-
 [CmdletBinding()]
 param (
   [switch]
@@ -54,7 +54,7 @@ class Installer {
         Get-Item -Path $src.Path |
         ForEach-Object {
           $relative = $_.FullName.StartsWith($PSScriptRoot) ? (Resolve-Path -LiteralPath $_ -Relative) : ($_.FullName -replace [regex]::Escape($env:USERPROFILE), '~')
-          $resolved = (Resolve-Path -LiteralPath $_).Path
+          $resolved = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($_)
           $name = $src.Name
           if (-not $name) {
             $name = Split-Path -Path $resolved -Leaf

@@ -13,7 +13,7 @@ Follow these steps in order:
 - `.EXAMPLE` should include usage examples, scenarios, and results.
 - `.OUTPUTS` should include the output type FQCN (Fully Qualified Class Name) and meaning.
   - Example:
-    - `[OutputType([void])]`: `.OUTPUTS None.`
+    - `[OutputType([void])]`
     - `[OutputType([string])]`: `.OUTPUTS System.String`
     - `[OutputType([string[]])]`: `.OUTPUTS System.String[]`
     - `[OutputType([System.IO.FileInfo])]`: `.OUTPUTS System.IO.FileInfo`

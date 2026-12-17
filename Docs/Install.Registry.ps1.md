@@ -4,7 +4,7 @@ external help file: Install.Registry.ps1-Help.xml
 HelpUri: ''
 Locale: ja-JP
 Module Name: ''
-ms.date: 11/09/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: Install.Registry.ps1
 ---
@@ -20,7 +20,7 @@ Imports registry settings and runs configuration scripts.
 ### __AllParameterSets
 
 ```
-Install.Registry.ps1
+Install.Registry.ps1 [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -34,6 +34,10 @@ Imports all `*.reg` files under Windows\Settings recursively and runs all `*.cmd
 Also copies user international settings to the welcome screen and new user profile, then restarts Explorer.
 
 ## EXAMPLES
+
+### Example 1
+
+{{ Add example description here }}
 
 ## PARAMETERS
 
