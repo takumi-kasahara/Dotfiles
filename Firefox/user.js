@@ -326,6 +326,8 @@ user_pref("browser.link.open_newwindow", 3);
  * 2: don't divert window.open with features
  */
 user_pref("browser.link.open_newwindow.restriction", 2);
+user_pref("browser.ml.linkPreview.enabled", true);
+user_pref("browser.ml.linkPreview.longPress", true);
 user_pref("browser.ml.linkPreview.optin", true);
 user_pref("browser.newtabpage.enabled", true);
 user_pref("browser.search.context.loadInBackground", true); // Open links in background.
@@ -396,12 +398,10 @@ user_pref("permissions.default.xr", 2);                   // 2: Disabled
 user_pref("browser.urlbar.trimHttps", true);                                  /** @see {@link https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#browser.urlbar.trimhttps} */
 user_pref("dom.enable_container_timing", true);                               /** @see {@link https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#dom.enable_container_timing} */
 user_pref("dom.headingoffset.enabled", true);                                 /** @see {@link https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#dom.headingoffset.enabled} */
-user_pref("dom.multiple_import_maps.enabled", true);                          /** @see {@link https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#dom.multiple_import_maps.enabled} */
 user_pref("dom.payments.request.enabled", true);                              /** @see {@link https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#dom.payments.request.enabled} */
 user_pref("dom.select.customizable_select.enabled", true);                    /** @see {@link https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#dom.select.customizable_select.enabled} */
 user_pref("gfx.canvas.colorspace.enabled", true);                             /** @see {@link https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#gfx.canvas.colorspace.enabled} */
 user_pref("javascript.options.experimental.export_star_default", true);       /** @see {@link https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#javascript.options.experimental.export_star_default} */
-user_pref("javascript.options.experimental.regexp_buffer_boundaries", true);  /** @see {@link https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#javascript.options.experimental.regexp_buffer_boundaries} */
 user_pref("layout.css.anchor-positioning.follows-transforms.enabled", true);  /** @see {@link https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#layout.css.anchor-positioning.follows-transforms.enabled} */
 user_pref("layout.css.appearance-base.enabled", true);                        /** @see {@link https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#layout.css.appearance-base.enabled} */
 user_pref("layout.css.convertFromNode.enabled", true);                        /** @see {@link https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#layout.css.convertfromnode.enabled} */
@@ -453,6 +453,7 @@ user_pref("browser.tabs.firefox-view.ui-state.recentlyclosed.open", true);
 user_pref("browser.tabs.firefox-view.ui-state.syncedtabs.open", true);
 user_pref("browser.translations.automaticallyPopup", false);
 user_pref("browser.translations.enable", true);
+user_pref("browser.widgets.generated.enabled", true);
 user_pref("privacy.trackingprotection.allow_list.baseline.enabled", false);
 user_pref("privacy.trackingprotection.allow_list.convenience.enabled", false);
 user_pref("privacy.userContext.enabled", false);
