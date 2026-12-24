@@ -46,7 +46,7 @@
       "label": "npm-check-updates",
       "type": "shell",
       "command": "npx",
-      "args": ["npm-check-updates", "--upgrade"],
+      "args": ["npm-check-updates", "--target", "minor", "--upgrade"],
       "problemMatcher": [],
       "hide": true
     },
