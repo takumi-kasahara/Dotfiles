@@ -9,4 +9,13 @@
       <command>qpdf.exe --qdf &quot;${SRC_FILE}&quot; &quot;${DST_FILE}&quot;</command>
     </unpack-file>
   </plugin>
+  <plugin name="CompareSQLite">
+    <event value="FILE_PACK_UNPACK" />
+    <file-filters value="\.sqlite$;\.sqlite3$" />
+    <is-automatic value="true" />
+    <extended-properties value="ProcessType=Content Extraction;MenuCaption=Compare SQLite" />
+    <unpack-file>
+      <command>cmd.exe /D /E:ON /V:OFF /C &quot;sqlite3.exe &quot;&quot;.dump&quot;&quot; &quot;&quot;${SRC_FILE}&quot;&quot; &gt; &quot;&quot;${DST_FILE}&quot;&quot;&quot;</command>
+    </unpack-file>
+  </plugin>
 </plugins>
