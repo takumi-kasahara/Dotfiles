@@ -944,7 +944,16 @@
   // #endregion
   // #region vscode-xml
   "xml.codeLens.enabled": true,
+  "xml.format.closingBracketNewLine": true,
+  "xml.format.joinCDATALines": true,
+  "xml.format.joinCommentLines": true,
+  "xml.format.joinContentLines": true,
+  "xml.format.maxLineWidth": 0,
+  "xml.format.splitAttributes": "auto",
+  "xml.generation.optionalElements": true,
+  "xml.inlayHint.enabled": true,
   "xml.validation.resolveExternalEntities": true,
+  "xml.validation.schema.fullXPathForTypeAlternatives": true,
   "xml.validation.xInclude.enabled": true,
   "xml.workspaceIndex.enabled": true,
   // #endregion
