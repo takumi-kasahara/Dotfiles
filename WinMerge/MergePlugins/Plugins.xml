@@ -3,7 +3,7 @@
   <plugin name="ComparePDF">
     <event value="FILE_PACK_UNPACK" />
     <file-filters value="\.pdf$" />
-    <is-automatic value="false" />
+    <is-automatic value="true" />
     <extended-properties value="ProcessType=Content Extraction;MenuCaption=Compare PDF" />
     <unpack-file>
       <command>qpdf.exe --qdf &quot;${SRC_FILE}&quot; &quot;${DST_FILE}&quot;</command>
