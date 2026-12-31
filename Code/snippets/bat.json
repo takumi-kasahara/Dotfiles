@@ -1,0 +1,207 @@
+{
+  // https://en.wikibooks.org/wiki/Windows_Batch_Scripting
+  // #region Template
+  "Template.Basic": {
+    "prefix": "template-script",
+    "body": [
+      "@echo off",
+      "setlocal enableextensions disabledelayedexpansion\n",
+      ":begin\n",
+      ":process",
+      "${0::: statement}\n",
+      ":end",
+      "exit /B %errorlevel%"
+    ]
+  },
+  "Template.Basic.RunAs": {
+    "prefix": "template-script-runas",
+    "body": [
+      "@echo off",
+      "setlocal enableextensions disabledelayedexpansion\n",
+      ":begin",
+      "net session >nul 2>&1",
+      "if errorlevel 1 (",
+      "  where /Q sudo >nul 2>&1",
+      "  if errorlevel 1 goto :no_sudo",
+      "  goto :elevate",
+      ")\n",
+      ":no_sudo",
+      "echo ERROR: Access is denied.",
+      "goto :end\n",
+      ":elevate",
+      "sudo --disable-input \"%~0\" %*",
+      "goto :end\n",
+      ":process",
+      "${0::: statement}\n",
+      ":end",
+      "exit /B %errorlevel%"
+    ]
+  },
+  // #endregion
+  // #region Syntax.For
+  "Syntax.For.Sequence": {
+    "prefix": "for",
+    "body": [
+      "for /L %%I in (${1:start},${2:inc::ent},${3:end}) do (",
+      "\t${0::: statements}",
+      ")"
+    ]
+  },
+  "Syntax.For.Pattern": {
+    "prefix": ["find", "for-pattern"],
+    "body": [
+      "for ${1:/D }${2:/R \"${3:path}\" }%%I in (${4:pattern}) do (",
+      "\t${0::: statements}",
+      ")"
+    ]
+  },
+  "Syntax.For.F": {
+    "prefix": "while-read",
+    "body": [
+      "for /F \"${1:usebackq}${2: skip=${3:0}}${4: eol=${5:;}}${6: delims=${7}}${8: tokens=${9:1}}\" %%I in (${10:pattern}) do (",
+      "\t${0::: statements}",
+      ")"
+    ]
+  },
+  "Syntax.For.ReadEachCommand": {
+    "prefix": "for-each-command",
+    "body": [
+      "for /F \"usebackq\" %%I in (`${1:command}`) do (",
+      "\t${0::: statements}",
+      ")"
+    ]
+  },
+  // #endregion
+  // #region Syntax.If
+  "Syntax.If": {
+    "prefix": "If",
+    "body": ["if ${1:cond} (", "\t${0::: if_true}", ")"]
+  },
+  "Syntax.If.Else": {
+    "prefix": "If.Else",
+    "body": [
+      "if ${1:cond} goto :if_true",
+      ":: if_false",
+      "goto :end_if\n",
+      ":if_true",
+      "${0::: if_true}\n",
+      ":end_if"
+    ]
+  },
+  "Syntax.If.Defined": {
+    "prefix": "If.Defined",
+    "body": ["if not defined ${1:variable} (", "\t${0::: statements}", ")"]
+  },
+  "Syntax.If.Exist": {
+    "prefix": "If.Exist",
+    "body": ["if exist \"${1:path}\" (", "\t${0::: statements}", ")"]
+  },
+  "Syntax.If.NotExist": {
+    "prefix": "If.NotExist",
+    "body": ["if not exist \"${1:path}\" (", "\t${0::: statements}", ")"]
+  },
+  // #endregion
+  // #region Set
+  "Set": {
+    "prefix": "Set",
+    "body": ["set \"${1:variable}=${2:value}\""]
+  },
+  "Set.From": {
+    "prefix": "$()",
+    "body": [
+      "for /F \"usebackq\" %%I in (`${1:command}`) do set \"${2:variable}=%%I\""
+    ]
+  },
+  "Set.TimeStamp": {
+    "prefix": "Set.TimeStamp",
+    "body": [
+      "for /F \"usebackq\" %%I in (`powershell -NoLogo -NoProfile -NonInteractive -ExecutionPolicy RemoteSigned -Command \"Get-Date -Format 'yyyyMMdd''T''HHmmss'\"`) do set \"TIMESTAMP=%%I\""
+    ]
+  },
+  // #endregion
+  // #region Variable
+  "Variable.SubString": {
+    "prefix": "%SubString",
+    "body": ["%${1:variable}:~${2:start}${3:,${4:length}}%"]
+  },
+  "Variable.Replace": {
+    "prefix": "%Replace",
+    "body": ["%${1:variable}:${2:find}=${3:replace}%"]
+  },
+  "Variable.Expand": {
+    "prefix": "%Expand",
+    "body": [
+      "${1|%,%%|}${3|~,~dp,~nx,~f,~d,~p,~n,~x,~s,~a,~t,~z|}${4:\\$${5:env}:}${2:variable}"
+    ]
+  },
+  // #endregion
+  // #region Idiom
+  "Idiom.Confirm": {
+    "prefix": ["Case", "Confirm"],
+    "body": [
+      "choice ${1:/C ${2:choices} }${3:/N }${4:/M \"${5:message}\" }${6:/T ${7:timeout} /D ${8:default}}",
+      "goto :case_%errorlevel%",
+      ":case_0",
+      ":: case_0",
+      "goto :end_case",
+      ":case_1",
+      ":: case_1",
+      "goto :end_case",
+      ":case_2",
+      ":: case_2",
+      "goto :end_case",
+      ":end_case"
+    ]
+  },
+  "Idiom.JoinArgs": {
+    "prefix": "Join",
+    "body": [
+      ":loop",
+      "if \"%~1\"==\"\" goto :process",
+      "set args=%args% \"%~1\"",
+      "shift /1",
+      "goto :loop\n",
+      ":process"
+    ]
+  },
+  "Idiom.Print": {
+    "prefix": "Print",
+    "body": ["set /P =\"${1:value}\"<nul"]
+  },
+  "Idiom.Function": {
+    "prefix": ["Fn", "Func"],
+    "body": [
+      ":: ${1:discription}",
+      ":${2:label}",
+      "\t$0",
+      "exit /B",
+      ":: end {2:label}"
+    ]
+  },
+  // #endregion
+  // #region MaybeError
+  "MaybeError.Try": {
+    "prefix": "Try",
+    "body": [
+      "where /Q ${1:command}",
+      "if errorlevel 1 goto :handle_error",
+      "goto :continue\n",
+      ":handle_error",
+      "$0",
+      "goto :end\n",
+      ":continue"
+    ]
+  },
+  "MaybeError.Args": {
+    "prefix": "Args",
+    "body": [
+      "if \"%~1\"==\"\" goto :usage",
+      "goto :continue\n",
+      ":usage",
+      "echo USAGE: %~nx0 ${0:args}",
+      "goto :end\n",
+      ":continue"
+    ]
+  }
+  // #endregion
+}

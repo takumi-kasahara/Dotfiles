@@ -1,0 +1,24 @@
+{
+  "enabledPlugins": {
+    "wt-agent-hooks@wt-local": true,
+    "browser-use": true,
+    "computer-use": true,
+    "dotnet@dotnet-agent-skills": true
+  },
+  "experimental": true,
+  "extraKnownMarketplaces": {
+    "wt-local": {
+      "source": {
+        "source": "directory",
+        "path": "C:\\Program Files\\WindowsApps\\Microsoft.IntelligentTerminal_0.2.2572.0_x64__8wekyb3d8bbwe\\wt-agent-hooks\\copilot"
+      }
+    },
+    "dotnet-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "dotnet/skills"
+      }
+    }
+  },
+  "model": "auto"
+}

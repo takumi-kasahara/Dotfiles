@@ -1,0 +1,23 @@
+[
+  {
+    "name": "OpenRouter",
+    "vendor": "openrouter",
+    "apiKey": "${input:chat.lm.secret.-217d34e3}"
+  },
+  {
+    "name": "Sakura",
+    "vendor": "customendpoint",
+    "apiKey": "${input:chat.lm.secret.46b2472f}",
+    "apiType": "chat-completions",
+    "models": [
+      {
+        "id": "preview/DeepSeek-V4.1-Flash-1017",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+        "url": "https://api.ai.sakura.ad.jp/v1",
+        "toolCalling": true,
+        "vision": true,
+        "contextWindow": 1024000
+      }
+    ]
+  }
+]

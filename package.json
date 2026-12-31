@@ -1,0 +1,16 @@
+{
+  "scripts": {
+    "lint": "prettier --write . && markdownlint-cli2 --fix {,**/}*.md && textlint .",
+    "lint:textlint": "textlint --fix .",
+    "update": "npm-check-updates --upgrade && npm install"
+  },
+  "devDependencies": {
+    "@textlint-ja/textlint-rule-preset-ai-writing": "^1.7.3",
+    "markdownlint-cli2": "^0.25.0",
+    "npm-check-updates": "^23.1.1",
+    "prettier": "^3.10.3",
+    "slopless": "^0.2.42",
+    "textlint": "^16.2.6"
+  },
+  "private": true
+}

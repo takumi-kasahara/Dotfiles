@@ -1,0 +1,21 @@
+[add "interactive"]
+  useBuiltin = true
+[core]
+  autocrlf = input    # https://git-scm.com/docs/git-config#Documentation/git-config.txt-coreautocrlf
+  fscache = true      # https://gitforwindows.org/diagnosing-performance-issues.html#enable-the-filesystem-cache
+  ignorecase = false  # https://git-scm.com/docs/git-config#Documentation/git-config.txt-coreignoreCase
+  longpaths = true    # https://gitforwindows.org/git-cannot-create-a-file-or-directory-with-a-long-path.html#opt-in-configuration
+  preloadindex = true # https://git-scm.com/docs/git-config#Documentation/git-config.txt-corepreloadIndex
+  quotepath = false   # https://git-scm.com/docs/git-config#Documentation/git-config.txt-corequotePath
+  safepcrlf = true    # https://git-scm.com/docs/git-config#Documentation/git-config.txt-coresafecrlf
+  symlinks = false    # https://git-scm.com/docs/git-config#Documentation/git-config.txt-coresymlinks
+[credential]
+  helper = manager
+[credential "https://dev.azure.com"]
+  useHttpPath = true
+[http]
+  sslBackend = schannel
+[init]
+  defaultBranch = main
+[safe]
+  directory = *

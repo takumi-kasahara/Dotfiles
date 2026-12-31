@@ -1,0 +1,13 @@
+{
+  "arrowParens": "avoid",
+  "quoteProps": "as-needed",
+  "singleQuote": true,
+  "overrides": [
+    {
+      "files": ["**/.apm/skills/windows-script-host/assets/**/*.js"],
+      "options": {
+        "trailingComma": "none"
+      }
+    }
+  ]
+}

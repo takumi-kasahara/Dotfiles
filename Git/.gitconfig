@@ -1,0 +1,217 @@
+[alias]
+  bash = !bash
+  export = !git-export.sh
+  # https://git-scm.com/docs/git-add
+  a = add --verbose
+  aa = a .
+  aaa = a --all
+  ai = a --interactive
+  ap = a --patch
+  au = a --update
+  # https://git-scm.com/docs/git-branch
+  b = branch --verbose --verbose
+  bb = b --all
+  # https://git-scm.com/docs/git-checkout
+  co = checkout
+  # https://git-scm.com/docs/git-cherry-pick
+  cp = cherry-pick
+  cpn = cp --no-commit
+  cpa = cp --abort
+  cpc = cp --continue
+  cpq = cp --quit
+  cps = cp --skip
+  # https://git-scm.com/docs/git-commit
+  ci = commit --verbose --signoff
+  cia = ci --all
+  squash = !git-squash.sh
+  sq = squash
+  amend-date = !git-amend-date.sh
+  amend = amend-date
+  sync-date = !git-sync-date.sh
+  sync = sync-date
+  # https://git-scm.com/docs/git-history
+  drop = history --drop
+  reword = !git-reword.sh
+  rw = reword
+  fixup = !git-fixup.sh
+  fx = fixup
+  # https://git-scm.com/docs/git-config
+  cfg = config --edit --local
+  cfgg = config --edit --global
+  cfgs = config --edit --system
+  alias = "!_() { git config --get \"alias.$1\"; }; _"
+  # https://git-scm.com/docs/git-fetch
+  ft = fetch --verbose
+  fta = ft --all
+  # https://git-scm.com/docs/git-merge
+  mg = merge --verbose
+  mgn = mg --no-commit
+  mga = merge --abort
+  mgc = merge --continue
+  mgs = merge --skip
+  # https://git-scm.com/docs/git-pull
+  pl = pull --verbose
+  pla = pl --all
+  # https://git-scm.com/docs/git-push
+  ps = push --verbose
+  psd = ps --delete
+  psf = ps --force-with-lease --force-if-includes
+  # https://git-scm.com/docs/git-rebase
+  rb = rebase --verbose --reapply-cherry-picks --committer-date-is-author-date
+  rbi = rb --interactive
+  rbu = rbi '@{upstream}'
+  rba = rebase --abort
+  rbc = rebase --continue
+  rbq = rebase --quit
+  rbs = rebase --skip
+  # https://git-scm.com/docs/git-rm
+  rmc = rm --cached
+  rmf = rm --force
+  # https://git-scm.com/docs/git-show
+  v = show --pretty=fuller
+  vp = v @~
+  vu = v '@{upstream}'
+  # https://git-scm.com/docs/git-stash
+  ls-stash = stash list
+  apply = stash apply
+  load = stash pop
+  save = stash push
+  # https://git-scm.com/docs/git-status
+  st = status --verbose
+  # https://git-scm.com/docs/git-switch
+  sw = switch
+  swc = sw --create
+  swd = sw --detach
+  # https://git-scm.com/docs/git-tag
+  t = tag
+  trm = t --delete
+  tmv = "!_() { git t \"$1\" \"$2\" && git trm \"$2\"; }; _"
+  # https://git-scm.com/docs/git-log
+  l = log --graph
+  ll = l --name-status
+  la = log --graph --all
+  lla = la --name-status
+  lu = l --left-right '@{upstream}'...@
+  llu = lu --name-status
+  # https://stackoverflow.com/questions/89332/how-do-i-recover-a-dropped-stash-in-git
+  rescue = !git-rescue.sh
+  bleach = !git reflog expire --verbose --expire=now --all && git gc --prune=now --aggressive && git prune --verbose --expire=now
+  # https://git-scm.com/docs/git-difftool
+  d = difftool --dir-diff --tool winmerge
+  dc = d --cached
+  dp = "!_() { git d \"${1:-@}~\" \"${1:-@}\"; }; _"
+  du = d '@{upstream}'
+  # https://git-scm.com/docs/git-mergetool
+  m = mergetool --tool winmerge
+  # https://git-scm.com/docs/git-revert
+  rv = revert
+  rvn = rv --no-commit
+  rva = rv --abort
+  rvc = rv --continue
+  rvq = rv --quit
+  rvs = rv --skip
+  # https://git-scm.com/docs/git-reset
+  rs = reset
+  rss = rs --soft
+  undo = rss @{1}
+  # https://git-scm.com/docs/git-restore
+  unstage = restore --staged
+  # https://git-scm.com/docs/git-update-index
+  skip = update-index --verbose --skip-worktree
+  no-skip = update-index --verbose --no-skip-worktree
+  # https://git-scm.com/docs/git-ls-files
+  ls-skip = !git ls-files -v | grep -E '^S'
+  # https://git-scm.com/docs/git-gc
+  gca = gc --aggressive
+  # https://git-scm.com/docs/git-for-each-ref
+  ls-refs = !git for-each-ref --sort -authordate | git format-rev --stdin-mode=text --format '%C(auto)%h%x09%ai'
+  # https://git-scm.com/docs/git-last-modified
+  ls-mods = !git last-modified --recursive | git format-rev --stdin-mode=text --format '%C(auto)%h%x09%ai'
+# https://git-scm.com/docs/git-branch
+[branch]
+  autoSetupMerge = simple   # https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchautoSetupMerge
+  autoSetupRebase = always  # https://git-scm.com/docs/git-config#Documentation/git-config.txt-branchautoSetupRebase
+[commit]
+  gpgSign = true            # https://git-scm.com/docs/git-commit#Documentation/git-commit.txt-commitgpgSign
+  template = ~/.gitmessage  # https://git-scm.com/docs/git-commit#Documentation/git-commit.txt-commitgpgSign
+  verbose = true            # https://git-scm.com/docs/git-commit#Documentation/git-commit.txt-commitgpgSign
+[core]
+	editor = C:/WINDOWS/system32/edit.exe
+  pager = LESSCHARSET=utf-8 less -IFJKNMRX
+	sshCommand = C:/Program Files/OpenSSH/ssh.exe
+# https://git-scm.com/docs/diff-config
+[diff]
+  algorithm = histogram   # https://git-scm.com/docs/diff-config#Documentation/diff-config.txt-diffalgorithm
+  indentHeuristic = true  # https://git-scm.com/docs/diff-config#Documentation/diff-config.txt-diffindentHeuristic
+[diff "astextplain"]
+  textconv = astextplain
+# https://git-scm.com/docs/git-difftool
+[difftool]
+  prompt = false
+[difftool "winmerge"]
+  cmd = winmerge-diff.sh \"$LOCAL\" \"$REMOTE\"
+  trustExitCode = false
+[fetch]
+  prune = true  # https://git-scm.com/docs/git-fetch#Documentation/git-fetch.txt-fetchprune
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[format]
+  pretty = format:%C(auto)%h%x09%ai%x09%an%x09%s%d  # https://git-scm.com/docs/pretty-formats
+[gpg]
+	program = C:/Program Files/GnuPG/bin/gpg.exe
+[gpg "ssh"]
+	program = C:/Program Files/OpenSSH/ssh-keygen.exe
+[gui]
+  fontui = -family \"Cascadia Next JP\" -size 10 -weight normal -slant roman -underline 0 -overstrike 0
+  fontdiff = -family \"Cascadia Next JP\" -size 10 -weight normal -slant roman -underline 0 -overstrike 0
+[log]
+  date = iso-local  # https://git-scm.com/docs/git-log#Documentation/git-log.txt-logdate
+  follow = true     # https://git-scm.com/docs/git-log#Documentation/git-log.txt-logfollow
+# https://git-scm.com/docs/git-hook
+[hook "prune-branch"]
+  event = post-checkout
+  command = git-prune-branch.sh
+[hook "reject-commit"]
+  event = pre-commit
+  command = git-reject-commit.sh
+[hook "reject-push"]
+  event = pre-push
+  command = git-reject-push.sh
+[include]
+  path = ~/user.gitconfig
+[merge]
+  autostash = true  # https://git-scm.com/docs/git-merge#Documentation/git-merge.txt-mergeautoStash
+  ff = false        # https://git-scm.com/docs/git-merge#Documentation/git-merge.txt-mergeff
+# https://git-scm.com/docs/git-mergetool
+[mergetool]
+  prompt = false
+[mergetool "winmerge"]
+  cmd = winmerge-merge.sh \"$LOCAL\" \"$REMOTE\" \"$BASE\" \"$MERGED\"
+  trustExitCode = false
+[pull]
+  ff = only       # https://git-scm.com/docs/git-config#Documentation/git-config.txt-pullff
+  rebase = merges # https://git-scm.com/docs/git-config#Documentation/git-config.txt-pullrebase
+[push]
+  autoSetupRemote = true    # https://git-scm.com/docs/git-push#Documentation/git-push.txt-pushautoSetupRemote
+  default = simple          # https://git-scm.com/docs/git-push#Documentation/git-push.txt-pushdefault
+  recurseSubmodules = check # https://git-scm.com/docs/git-push#Documentation/git-push.txt-pushrecurseSubmodules
+# https://git-scm.com/docs/git-rebase
+[rebase]
+  abbreviateCommands = true   # https://git-scm.com/docs/git-rebase#Documentation/git-rebase.txt-rebaseabbreviateCommands
+  autosquash = true           # https://git-scm.com/docs/git-rebase#Documentation/git-rebase.txt-rebaseautoSquash
+  autostash = true            # https://git-scm.com/docs/git-rebase#Documentation/git-rebase.txt-rebaseautoStash
+  missingCommitsCheck = warn  # https://git-scm.com/docs/git-rebase#Documentation/git-rebase.txt-rebasemissingCommitsCheck
+  rebaseMerges = true         # https://git-scm.com/docs/git-rebase#Documentation/git-rebase.txt-rebaserebaseMerges
+  updateRefs = true           # https://git-scm.com/docs/git-rebase#Documentation/git-rebase.txt-rebaseupdateRefs
+[status]
+  branch = true     # https://git-scm.com/docs/git-config#Documentation/git-config.txt-statusbranch
+  short = true      # https://git-scm.com/docs/git-config#Documentation/git-config.txt-statusshort
+  showStash = true  # https://git-scm.com/docs/git-config#Documentation/git-config.txt-statusshowStash
+[submodule]
+  propagateBranches = true  # https://git-scm.com/docs/git-config#Documentation/git-config.txt-submodulepropagateBranches
+  recurse = true            # https://git-scm.com/docs/git-config#Documentation/git-config.txt-submodulerecurse
+[user]
+  useConfigOnly = true  # https://git-scm.com/docs/git-config#Documentation/git-config.txt-useruseConfigOnly
